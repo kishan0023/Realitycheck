@@ -1,0 +1,14 @@
+# Environment variables (your API keys!)
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Database and cache (optional)
+*.db
+articles_cache.json
+
+# Virtual environment
+.venv/
+venv/

@@ -1,0 +1,163 @@
+[
+  {
+    "module_outputs": {
+      "ml": {
+        "verdict": "FALSE",
+        "confidence": 0.85,
+        "score": 0.85,
+        "features": []
+      },
+      "groq": {
+        "verdict": "FALSE",
+        "confidence": 90,
+        "consistency_score": 0.8,
+        "method": "self_consistency",
+        "key_points": []
+      },
+      "rag": {
+        "count": 5,
+        "strength": 0.8,
+        "top_sources": [
+          "reuters.com",
+          "who.int"
+        ]
+      },
+      "heuristics": {
+        "is_suspicious": true,
+        "suspicion_score": 0.7
+      },
+      "metadata": {
+        "title": "BREAKING: Fake news example"
+      }
+    },
+    "true_verdict": "FALSE",
+    "source": "example",
+    "timestamp": "2026-01-05T17:15:15.925829",
+    "phase": 3
+  },
+  {
+    "module_outputs": {
+      "ml": {
+        "verdict": "UNKNOWN",
+        "confidence": 96.0,
+        "method": "bert_model",
+        "calibrated_confidence": 96.0
+      },
+      "groq": {
+        "verdict": "FALSE",
+        "confidence": 87,
+        "method": "self_consistency",
+        "calibrated_confidence": 87.0
+      },
+      "rag": {
+        "count": 10,
+        "strength": -6.374867620944977,
+        "advanced_analysis": {
+          "strength": -6.374867620944977,
+          "consistency": 1.0,
+          "source_diversity": 0.1,
+          "recency": 0.5,
+          "source_credibility": 0.5,
+          "evidence_types": {
+            "contextual": 8,
+            "contradicting": 2
+          },
+          "total_count": 10,
+          "supporting_count": 0,
+          "contradicting_count": 2
+        },
+        "evidence_summary": "Found 10 relevant documents. 2 contradicting pieces of evidence. Evidence mostly contradicts the claim.",
+        "supporting_count": 0,
+        "contradicting_count": 2
+      },
+      "heuristics": {
+        "is_suspicious": false,
+        "suspicion_score": 0.00196078431372549,
+        "clickbait_score": 0.0,
+        "sensational_score": 0.0,
+        "emotional_score": 0.0,
+        "punctuation_score": 0.0,
+        "caps_ratio": 0.0196078431372549,
+        "heuristics": {
+          "has_clickbait": false,
+          "has_sensational_language": false,
+          "has_emotional_language": false,
+          "has_excessive_punctuation": false,
+          "has_all_caps": false
+        }
+      },
+      "metadata": {
+        "title": "Vaccines contain microchips for government tracking",
+        "summary": "Conspiracy theory about COVID-19 vaccines",
+        "timestamp": "2026-01-05T17:17:07.807532"
+      }
+    },
+    "true_verdict": "FALSE",
+    "source": "system_prediction",
+    "timestamp": "2026-01-05T17:17:08.297764",
+    "phase": 3
+  },
+  {
+    "module_outputs": {
+      "ml": {
+        "verdict": "UNKNOWN",
+        "confidence": 97.5,
+        "method": "bert_model",
+        "calibrated_confidence": 97.5
+      },
+      "groq": {
+        "verdict": "UNVERIFIABLE",
+        "confidence": 20,
+        "method": "self_consistency",
+        "calibrated_confidence": 20.0
+      },
+      "rag": {
+        "count": 10,
+        "strength": -5.954623242855072,
+        "advanced_analysis": {
+          "strength": -5.954623242855072,
+          "consistency": 1.0,
+          "source_diversity": 0.1,
+          "recency": 0.5,
+          "source_credibility": 0.5,
+          "evidence_types": {
+            "contradicting": 3,
+            "neutral": 1,
+            "contextual": 6
+          },
+          "total_count": 10,
+          "supporting_count": 0,
+          "contradicting_count": 3
+        },
+        "evidence_summary": "Found 10 relevant documents. 3 contradicting pieces of evidence. Evidence mostly contradicts the claim.",
+        "supporting_count": 0,
+        "contradicting_count": 3
+      },
+      "heuristics": {
+        "is_suspicious": false,
+        "suspicion_score": 0.0018867924528301887,
+        "clickbait_score": 0.0,
+        "sensational_score": 0.0,
+        "emotional_score": 0.0,
+        "punctuation_score": 0.0,
+        "caps_ratio": 0.018867924528301886,
+        "heuristics": {
+          "has_clickbait": false,
+          "has_sensational_language": false,
+          "has_emotional_language": false,
+          "has_excessive_punctuation": false,
+          "has_all_caps": false
+        }
+      },
+      "metadata": {
+        "title": "Regular exercise shown to reduce dementia risk by 30%",
+        "summary": "New medical study confirms cognitive benefits",
+        "timestamp": "2026-01-05T17:17:09.246114"
+      }
+    },
+    "true_verdict": "FALSE",
+    "source": "system_prediction",
+    "timestamp": "2026-01-05T17:17:09.729174",
+    "phase": 3
+  }
+]

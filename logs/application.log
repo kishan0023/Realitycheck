@@ -1,0 +1,2 @@
+2026-04-28 08:38:51,693 - monitoring - INFO - Using built-in metrics (Prometheus not available)
+2026-04-28 08:38:51,693 - monitoring - INFO - [monitoring] Monitoring system initialized for fake-news-detector | Metadata: {'version': '4.0.0', 'prometheus': False, 'psutil': True}

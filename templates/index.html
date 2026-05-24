@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📰 RealityCheck - AI News Verification System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-search"></i>
+                    <div>
+                        <h1>RealityCheck</h1>
+                        <p class="subtitle">AI-Powered News Verification System</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button id="theme-toggle" class="btn btn-secondary">
+                        <i class="fas fa-moon"></i> Dark Mode
+                    </button>
+                    <button id="refresh-all" class="btn btn-primary">
+                        <i class="fas fa-sync-alt"></i> Refresh
+                    </button>
+                </div>
+            </div>
+
+            <!-- Stats Bar -->
+            <div class="stats-bar">
+                <div class="stat-card">
+                    <div class="stat-value" id="total-articles">0</div>
+                    <div class="stat-label">Total Articles</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="fake-count">0</div>
+                    <div class="stat-label">Misleading News</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="verified-count">0</div>
+                    <div class="stat-label">Verified News</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="suspicious-count">0</div>
+                    <div class="stat-label">Suspicious</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="last-updated-stat">Just now</div>
+                    <div class="stat-label">Last Updated</div>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="all">
+                    <i class="fas fa-globe"></i> All News
+                    <span class="badge" id="all-badge">0</span>
+                </button>
+                <button class="tab-btn" data-tab="fake_news">
+                    <i class="fas fa-times-circle"></i> Misleading
+                    <span class="badge fake" id="fake-badge">0</span>
+                </button>
+                <button class="tab-btn" data-tab="verified_news">
+                    <i class="fas fa-check-circle"></i> Verified
+                    <span class="badge verified" id="verified-badge">0</span>
+                </button>
+                <button class="tab-btn" data-tab="suspicious">
+                    <i class="fas fa-exclamation-triangle"></i> Suspicious
+                    <span class="badge suspicious" id="suspicious-badge">0</span>
+                </button>
+            </div>
+
+            <!-- Controls -->
+            <div class="control-panel">
+                <div class="search-container">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="search-input" placeholder="Search articles by title, source, or content...">
+                </div>
+                
+                <div class="filter-group">
+                    <select id="source-filter" class="filter-select">
+                        <option value="">All Sources</option>
+                        <option value="altnews.in">AltNews</option>
+                        <option value="thehindu.com">The Hindu</option>
+                        <option value="news18.com">News18</option>
+                        <option value="ndtv.com">NDTV</option>
+                        <option value="bbc.com">BBC</option>
+                    </select>
+                    
+                    <select id="confidence-filter" class="filter-select">
+                        <option value="">All Confidence</option>
+                        <!-- <option value="High">High Confidence</option>
+                        <option value="Medium">Medium Confidence</option>
+                        <option value="Low">Low Confidence</option> -->
+                    </select>
+                    
+                    <select id="sort-filter" class="filter-select">
+                        <option value="newest">Newest First</option>
+                        <option value="oldest">Oldest First</option>
+                        <option value="title">Title A-Z</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Status Indicator -->
+            <div class="status-indicator">
+                <div class="status" id="status">Ready to load articles...</div>
+                <div class="loader" id="loader" style="display: none;">
+                    <div class="spinner"></div>
+                    <span id="loader-text">Loading...</span>
+                </div>
+            </div>
+
+            <!-- Articles Container -->
+            <div id="articles-container">
+                <div class="articles-grid" id="articles-grid">
+                    <!-- Articles will be loaded here -->
+                    <div class="empty-state">
+                        <i class="fas fa-newspaper fa-3x"></i>
+                        <h3>No Articles Loaded</h3>
+                        <p>Click refresh button or wait for automatic loading.</p>
+                    </div>
+                </div>
+                
+                <!-- Pagination -->
+                <div class="pagination">
+                    <button class="pagination-btn" id="prev-btn" disabled>
+                        <i class="fas fa-chevron-left"></i> Previous
+                    </button>
+                    <div class="page-info">
+                        Page <span id="current-page">1</span> of <span id="total-pages">1</span>
+                        (<span id="visible-count">0</span> articles)
+                    </div>
+                    <button class="pagination-btn" id="next-btn" disabled>
+                        Next <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Custom Verifier -->
+            <section class="custom-verifier">
+                <div class="verifier-header">
+                    <h2 class="verifier-title">
+                        <i class="fas fa-microscope"></i> Verify Custom Article
+                    </h2>
+                    <div class="classification-info">
+                        <span class="dot fake"></span> Fake News &nbsp;
+                        <span class="dot verified"></span> Verified &nbsp;
+                        <span class="dot suspicious"></span> Suspicious
+                    </div>
+                </div>
+                
+                <div class="verifier-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="verify-title">
+                                <i class="fas fa-heading"></i> Article Title *
+                            </label>
+                            <input type="text" id="verify-title" placeholder="Enter article title...">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="verify-source">
+                                <i class="fas fa-newspaper"></i> Publication Source
+                            </label>
+                            <input type="text" id="verify-source" placeholder="e.g., news18.com, thehindu.com">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="verify-summary">
+                            <i class="fas fa-align-left"></i> Article Content
+                        </label>
+                        <textarea id="verify-summary" rows="4" 
+                                  placeholder="Paste article content or summary for analysis..."></textarea>
+                        <div class="char-count">Characters: <span id="char-count">0</span></div>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="verify-link">
+                            <i class="fas fa-link"></i> Article URL (Optional)
+                        </label>
+                        <input type="url" id="verify-link" placeholder="https://example.com/article">
+                    </div>
+                </div>
+                
+                <div class="verifier-actions">
+                    <button id="verify-clear" class="btn btn-outline">
+                        <i class="fas fa-eraser"></i> Clear Form
+                    </button>
+                    <button id="verify-submit" class="btn btn-primary">
+                        <i class="fas fa-check-circle"></i> Analyze Article
+                    </button>
+                </div>
+                
+                <div class="result-container" id="result-container">
+                    <div class="result-header">
+                        <h3>Analysis Results</h3>
+                        <div class="confidence-meter">
+                            <span>Confidence:</span>
+                            <div class="meter">
+                                <div class="meter-fill" id="confidence-meter-fill" style="width: 0%"></div>
+                            </div>
+                            <span id="confidence-value">0%</span>
+                        </div>
+                    </div>
+                    
+                    <div class="result-box" id="result-box">
+                        <div class="empty-result">
+                            <i class="fas fa-chart-bar"></i>
+                            <p>Submit an article for AI-powered verification analysis</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Status Bar -->
+    <div class="status-bar">
+        <div class="status-content">
+            <div class="connection-status">
+                <span id="connection-status">
+                    <i class="fas fa-circle status-dot"></i>
+                    <span>Connecting...</span>
+                </span>
+                <span class="live-indicator" id="live-indicator" style="display: none;">
+                    <i class="fas fa-circle"></i> LIVE
+                </span>
+            </div>
+            
+            <div class="api-status">
+                <i class="fas fa-plug"></i>
+                <span>Backend: <span id="backend-status">Checking...</span></span>
+            </div>
+            
+            <div class="last-updated">
+                <i class="fas fa-clock"></i>
+                <span id="last-updated">Last updated: Never</span>
+            </div>
+            
+            <div class="version-info">
+                <i class="fas fa-code-branch"></i>
+                <span>v1.0.0</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Article Detail Modal -->
+    <div class="modal" id="article-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title">Article Details</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="article-meta">
+                    <span class="article-category" id="modal-category">Loading...</span>
+                    <span class="article-source" id="modal-source">Unknown Source</span>
+                    <span class="article-date" id="modal-date">Just now</span>
+                </div>
+                
+                <h3 id="modal-article-title">Title will appear here</h3>
+                
+                <div class="article-content">
+                    <h4>Summary:</h4>
+                    <p id="modal-summary">Summary will appear here...</p>
+                </div>
+                
+                <div class="classification-details">
+                    <h4>Classification Analysis:</h4>
+                    <div class="detail-item">
+                        <span class="detail-label">Method:</span>
+                        <span class="detail-value" id="modal-method">Domain analysis</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Confidence:</span>
+                        <span class="detail-value" id="modal-confidence">High</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Classification:</span>
+                        <span class="detail-value" id="modal-classification">Loading...</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Word Count:</span>
+                        <span class="detail-value" id="modal-wordcount">0</span>
+                    </div>
+                </div>
+                
+                <div class="modal-actions">
+                    <a href="#" target="_blank" id="modal-link" class="btn btn-primary">
+                        <i class="fas fa-external-link-alt"></i> View Original
+                    </a>
+                    <button class="btn btn-outline" id="copy-link">
+                        <i class="fas fa-copy"></i> Copy Link
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script>
+        // Global configuration
+        window.API_BASE_URL = window.location.origin;
+        window.APP_CONFIG = {
+            autoRefresh: true,
+            refreshInterval: 30000, // 30 seconds
+            articlesPerPage: 12,
+            enableWebSockets: false
+        };
+    </script>
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>

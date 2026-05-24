@@ -1,0 +1,2416 @@
+[
+  {
+    "id": "5d69a86b777b68e1ec04f4954e72680d_0",
+    "title": "20/01/2026 05:01 GMT",
+    "text": "The latest five minute news bulletin from BBC World Service.",
+    "url": "https://www.bbc.co.uk/programmes/w172zwx2q3mp56w",
+    "source": "BBC News",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T05:06:00Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 10,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "d874c4b3b8520f07fb7f3f3908777e55_0",
+    "title": "US officials probing Minnesota ICE protest that disrupted church service",
+    "text": "Separately, the US justice department said on Friday it had opened investigations into Minneapolis Mayor Jacob Frey and Minnesota Governor Tim Walz, both Democrats, for allegedly impeding federal imm… [+1179 chars]",
+    "url": "https://www.bbc.co.uk/news/articles/c3wz93gwj8qo",
+    "source": "BBC News",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T05:05:46Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 31,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "f7704b2b4c2ee5ef605a848a86b226a5_0",
+    "title": "Wall Street sinks as Trump threatens 8 European countries with tariffs over Greenland",
+    "text": "NEW YORK (AP) Stocks slumped on Wall Street Tuesday after President Donald Trump threatened to hit eight European countries with new tariffs as tensions escalate over his attempts to assert American … [+5173 chars]",
+    "url": "https://apnews.com/article/stock-markets-trump-greenland-inflation-58a6fed13a1e04afd57f0a22a2c9cfb0",
+    "source": "Associated Press",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T04:22:41Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 34,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "d511f6bca04e16d04b9101203432a379_0",
+    "title": "20/01/2026 04:01 GMT",
+    "text": "The latest five minute news bulletin from BBC World Service.",
+    "url": "https://www.bbc.co.uk/programmes/w172zwx2q3mp1gr",
+    "source": "BBC News",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T04:06:00Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 10,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "23ef50beb709641e6c81a7c0b201ee9b_0",
+    "title": "North Korea's Kim dismisses vice premier over factory project",
+    "text": "SEOUL, South Korea (AP) North Korean leader Kim Jong Un dismissed a vice premier in charge of the countrys machine-building industry, state media reported Tuesday, in an apparent bid to strengthen di… [+1783 chars]",
+    "url": "https://apnews.com/article/north-korea-politics-kim-dismiss-vice-premier-e0ae9be5d8f3d73273f13c20a8bb3bbe",
+    "source": "Associated Press",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T03:53:47Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 34,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "4a9356de231c425f169a98c70c2417ee_0",
+    "title": "20/01/2026 03:01 GMT",
+    "text": "The latest five minute news bulletin from BBC World Service.",
+    "url": "https://www.bbc.co.uk/programmes/w172zwx2q3mnxqm",
+    "source": "BBC News",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T03:06:00Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 10,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "fad12e7b401383a9f7e53caf4a908197_0",
+    "title": "Body of Canadian woman, 19, found surrounded by dingoes on Australian island",
+    "text": "Police in Queensland, Australia are investigating the death of a 19-year-old woman after her body was found surrounded by wild dogs on a beach at KGari, formerly known as Fraser Island. The island, … [+2139 chars]",
+    "url": "https://www.cnn.com/2026/01/19/australia/canadian-dingoes-fraser-island-intl-scli",
+    "source": "CNN",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T02:59:26Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 36,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "6e660ec47816f11292ec046ea2025d9d_0",
+    "title": "20/01/2026 02:01 GMT",
+    "text": "The latest five minute news bulletin from BBC World Service.",
+    "url": "https://www.bbc.co.uk/programmes/w172zwx2q3mnszh",
+    "source": "BBC News",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T02:06:00Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 10,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "d528e613eb0a2daffe27a8fc69639cef_0",
+    "title": "Minnesota AG on DOJ response to anti-ICE protests: ‘Wrongdoing has nothing to do with whether they’re going to investigate’",
+    "text": "Minnesota Attorney General Keith Ellison joins Erin Burnett OutFront amid escalating tensions between state and federal officials, including the ongoing surge of ICE officers and a DOJ investigation … [+34 chars]",
+    "url": "https://www.cnn.com/2026/01/19/us/video/ebof-mn-attorney-general-ellison?cid=external-feeds_iluminar_yahoo",
+    "source": "CNN",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T01:39:08Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 31,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "92804a2c73f6f8d947cdbf18b16eaada_0",
+    "title": "Greece: Rescuers on Trial",
+    "text": "In a case with profound implications for European migration policy, two dozen former volunteer humanitarian workers have been on trial on the Greek island of Lesbos. Seven years ago, they were arrest… [+1585 chars]",
+    "url": "https://www.bbc.co.uk/programmes/p0mvy21r",
+    "source": "BBC News",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T01:30:00Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 34,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "733cb7bfeffa2ec68949dd351877b267_0",
+    "title": "Trial launched in Ramsey to 'help spot health risks early'",
+    "text": "He said it was hoped the scheme could be expanded into island-wide services, with the pilot offering health and care services \"a blueprint\" to roll it out in other areas. Frailty coordinator Georgia… [+1200 chars]",
+    "url": "https://www.bbc.co.uk/news/articles/cn403k79me0o",
+    "source": "BBC News",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T01:18:44Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 35,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "8f12dedac9b698e4cab1248a963e57a7_0",
+    "title": "20/01/2026 01:01 GMT",
+    "text": "The latest five minute news bulletin from BBC World Service.",
+    "url": "https://www.bbc.co.uk/programmes/w172zwx2q3mnp7c",
+    "source": "BBC News",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T01:06:00Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 10,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "18eacc3dcdd0764b1ac0b0bb2d9d0bb1_0",
+    "title": "83-year-old man convicted of killing Uber driver who he wrongly thought was scamming him | CNN",
+    "text": "A jury convicted an 83-year-old Ohio man of murder in the shooting of an Uber driver who he wrongly thought was trying to rob him after scam phone calls deceived them both. William J. Brock fatally … [+1366 chars]",
+    "url": "https://www.cnn.com/2026/01/19/us/ohio-scam-caller-uber-driver-killed",
+    "source": "CNN",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T00:47:46Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 39,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "9509739d1857e7b39a5273a172f4bdb9_0",
+    "title": "NYSE working on a new platform for trading digital tokens around the clock",
+    "text": "The New York Stock Exchange is working on a digital platform that would enable investors to trade digital tokens around the clock. The platform would be separate from the NYSE itself, which operates… [+1186 chars]",
+    "url": "https://apnews.com/article/nyse-tokenization-trading-platform-588b84ea6d3b4745da42d58bb80bd718",
+    "source": "Associated Press",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T00:06:13Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 35,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "3907db63ffbc03e9eecf2626f57859eb_0",
+    "title": "20/01/2026 00:01 GMT",
+    "text": "The latest five minute news bulletin from BBC World Service.",
+    "url": "https://www.bbc.co.uk/programmes/w172zwx2q3mnkh7",
+    "source": "BBC News",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-20T00:06:00Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 10,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-21T11:18:59.383696"
+    }
+  },
+  {
+    "id": "a6137e0a2cca317239ee7fdfc9b30b65_0",
+    "title": "Balasore horror: Cow vigilantes who ‘lynched’ Makandar Mohammad were known to him",
+    "text": "Trigger Warning: Graphic Visuals of Violence It was a stroke of bad luck that brought 35-year-old Sheikh Makandar Mohammad face to face with the miscreants who lynched him on January... The post Balasore horror: Cow vigilantes who ‘lynched’ Makandar Mohammad were known to him appeared first on Alt News .",
+    "url": "https://www.altnews.in/balasore-horror-cow-vigilantes-who-lynched-makandar-mohammad-were-known-to-him/",
+    "source": "AltNews",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Sun, 18 Jan 2026 05:45:16 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 50,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "2b9f13a0b9b3ae25429c9ab232aff14a_0",
+    "title": "Video Of Decapitated Gandhi Statue In West Bengal Peddled As Bangladesh",
+    "text": "BOOM found the viral video of the vandalised Gandhi statue is actually from Chakulia in North Dinajpur, West Bengal.",
+    "url": "https://www.boomlive.in/fact-check/mahatma-gandhi-statue-decapitated-false-bangladesh-claim-viral-west-bengal-chakulia-fact-check-30509",
+    "source": "BoomLive",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 11:48:13 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 19,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "4091867ea0e8d95d4468ac8991fbc351_0",
+    "title": "What Caused Spain's Deadly Train Crash—And Could It Happen Again?",
+    "text": "Experts point out that the collision between Iryo and Renfe trains exposes urgent need to modernize Spain's aging high-speed rail infrastructure.",
+    "url": "https://www.boomlive.in/explainers/what-caused-spains-deadly-train-crashand-could-it-happen-again-30508",
+    "source": "BoomLive",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 11:30:29 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 21,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "837008d81b3209e812b66b41d2706c8e_0",
+    "title": "Inside The Influencer Campaign That Defended A Contested Aravalli Order",
+    "text": "Decode found that several creators defending the now-stayed Supreme Court order were managed by the same influencer agency and misrepresented key aspects of the judgment.",
+    "url": "https://www.boomlive.in/decode/inside-the-influencer-campaign-that-defended-a-contested-aravalli-order-30507",
+    "source": "BoomLive",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 11:10:15 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 25,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "9892e70ef62845a30bd6589b3ed524f3_0",
+    "title": "Video Of Heated Exchange Between Reporter And COAS Is A Deepfake",
+    "text": "BOOM found that the voice-over in the clip is entirely fabricated and generated using artificial intelligence (AI).",
+    "url": "https://www.boomlive.in/fact-check/fake-news-video-journalist-questioning-coas-operation-sindoor-ai-audio-30490",
+    "source": "BoomLive",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Mon, 19 Jan 2026 09:29:50 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 17,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "695d1dfe4cf04a5f4fcb6f84cdd3b21c_0",
+    "title": "Review: SC Rules That Prescribing Qualifications for Public Employment Are A Policy Decision; Not Open to Judicial Interference Unless Arbitrary.",
+    "text": "In this edition of Court Judgements review, we shall look at the Supreme Court’s judgement on educational qualifications for a job, and order on including disability rights under the Corporate Social Responsibility, Jammu and Kashmir and Ladakh High Court’s judgement on possession and circulation of obscene content, Orissa High Court’s judgement on legitimacy of second [...] The post Review: SC Rules That Prescribing Qualifications for Public Employment Are A Policy Decision; Not Open to Judicial Interference Unless Arbitrary. appeared first on FACTLY .",
+    "url": "https://factly.in/review-sc-rules-that-prescribing-qualifications-for-public-employment-are-a-policy-decision-not-open-to-judicial-interference-unless-arbitrary/",
+    "source": "Factly",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Wed, 21 Jan 2026 03:00:00 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 83,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "d455b031e4b17517e2c152fb167eadcc_0",
+    "title": "కొనుగోలు చేయకుండా వెళ్లిన కస్టమర్ కాళ్లు పట్టుకుని షాప్ యజమాని ఏడుస్తున్నట్లు చూపిస్తున్న ఈ వీడియో నిజమైనది కాదు",
+    "text": "ఒక కస్టమర్ గంటల తరబడి అనేక వస్తువులను చూసి ఏమీ కొనకుండా వెళ్లిపోవటంతో ఆ షాప్ యజమాని ఏడవటం ప్రారంభించిందంటూ ఒక వీడియో సోషల్ మీడియాలో (ఇక్కడ, ఇక్కడ, ఇక్కడ) షేర్ చెయ్యబడుతోంది. ACN భారత్ న్యూస్, ఇండియా టీవీ 365తో సహా అనేక మీడియా సంస్థలు కూడా ఈ క్లిప్‌ను తమ అధికారిక సోషల్ మీడియా పేజీలలో పోస్ట్ చేశాయి. దీని వెనుక ఎంత నిజముందో ఈ కథనం ద్వారా తెలుసుకుందాం. క్లెయిమ్: కస్టమర్ ఏమీ [...] The post కొనుగోలు చేయకుండా వెళ్లిన కస్టమర్ కాళ్లు పట్టుకుని షాప్ యజమాని ఏడుస్తున్నట్లు చూపిస్తున్న ఈ వీడియో నిజమైనది కాదు appeared first on FACTLY .",
+    "url": "https://factly.in/telugu-this-viral-video-showing-a-shopkeeper-crying-and-holding-a-customers-feet-after-the-customer-leaves-without-buying-anything-is-scripted/",
+    "source": "Factly",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 15:13:19 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 77,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "122e283a0bb92bec8005069b3f191755_0",
+    "title": "This viral photo of a decapitated Gandhi statue is not from Bangladesh; the incident took place in West Bengal",
+    "text": "A photo showing a decapitated statue of Mahatma Gandhi is going viral on social media (here, here, and here), with claims that the incident took place in Bangladesh. Let’s verify the claim made in the post in this article. Claim: The photo shows a statue of Mahatma Gandhi that was decapitated in Bangladesh. Fact: The [...] The post This viral photo of a decapitated Gandhi statue is not from Bangladesh; the incident took place in West Bengal appeared first on FACTLY .",
+    "url": "https://factly.in/the-viral-photo-of-a-decapitated-gandhi-statue-is-not-from-bangladesh-the-incident-took-place-in-west-bengal/",
+    "source": "Factly",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 11:59:39 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 82,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "11a63c45c95e5b2be838aadfeafa21ec_0",
+    "title": "This video of General Upendra Dwivedi, commenting on Operation Sindoor and U.S. intervention, is a deepfake",
+    "text": "A video of General Upendra Dwivedi, Chief of Army Staff (COAS), at a press conference is circulating on social media with a claim that during the interaction, a Zee News representative asked about the outcome of Operation Sindoor, and that General Dwivedi replied that India’s actions were limited due to intervention by U.S. President Donald [...] The post This video of General Upendra Dwivedi, commenting on Operation Sindoor and U.S. intervention, is a deepfake appeared first on FACTLY .",
+    "url": "https://factly.in/this-video-of-general-upendra-dwivedi-commenting-on-operation-sindoor-and-u-s-intervention-is-a-deepfake/",
+    "source": "Factly",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 11:32:13 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 79,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "f94fc309dbcd812092a212ca128b5021_0",
+    "title": "A photo of Muslims standing in a queue during the 2024 Lok Sabha election in Varanasi is being shared as visuals from the 2026 BMC election",
+    "text": "Maharashtra conducted elections for 29 municipal corporations on 15 January 2025. The key political battle was in Mumbai’s Brihanmumbai Municipal Corporation (BMC), where over 50 lakh people cast their votes. In the 227-seat civic body, the BJP-led Mahayuti alliance secured a majority by winning around 118 seats, crossing the 114-seat mark (here, here and here). [...] The post A photo of Muslims standing in a queue during the 2024 Lok Sabha election in Varanasi is being shared as visuals from the 2026 BMC election appeared first on FACTLY .",
+    "url": "https://factly.in/a-photo-of-muslims-standing-in-a-queue-during-the-2024-lok-sabha-election-in-varanasi-is-being-shared-as-visuals-from-the-2026-bmc-election/",
+    "source": "Factly",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 08:51:34 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 89,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "8062fa087bd2a803f5e77c56837ada2d_0",
+    "title": "This viral video showing a shopkeeper crying and holding a customer’s feet after the customer leaves without buying anything is scripted",
+    "text": "A video circulating on social media (here, here, here, and here) purports to show a real incident in which a woman is seen crying uncontrollably while pleading with another woman, said to be a customer. According to the claim accompanying the video, the shopkeeper became emotional after spending hours showing multiple products, designs, and colours, [...] The post This viral video showing a shopkeeper crying and holding a customer’s feet after the customer leaves without buying anything is scripted appeared first on FACTLY .",
+    "url": "https://factly.in/this-viral-video-showing-a-shopkeeper-crying-and-holding-a-customers-feet-after-the-customer-leaves-without-buying-anything-is-scripted/",
+    "source": "Factly",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 08:09:20 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 84,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "54e2175da1b1a2031363a282ebd62b6b_0",
+    "title": "ఖమేనీ వ్యతిరేక టీ-షర్ట్ ధరించి నిరసన తెలుపుతున్న మహిళ యొక్క ఈ వీడియో పారిస్‌లో తీసినది; ఇరాన్‌లో కాదు",
+    "text": "ఇరాన్‌లో ఖమేనీకి వ్యతిరేకంగా నిరసనలు తీవ్రమవుతున్నట్లు చూపిస్తూ, ఒక వీడియో సోషల్ మీడియాలో వైరల్ అవుతోంది (ఇక్కడ, ఇక్కడ, & ఇక్కడ). ఈ వీడియోలో ఒక మహిళ తన బుర్ఖాను తీసేసి, ఇరాన్ సుప్రీం నాయకుడు అయ్యతొల్లా అలీ ఖమేనీకి వ్యతిరేక సందేశం ఉన్న టీ-షర్ట్ ను ప్రదర్శిస్తున్నట్లు మనం చూడవచ్చు. ఈ కథనం ద్వారా అందులో ఎంత నిజముందో చూద్దాం. క్లెయిమ్: ఇరాన్‌లోని ఒక మహిళ అయతుల్లా అలీ ఖమేనీకి వ్యతిరేకంగా సందేశం ఉన్న టీ-షర్టును [...] The post ఖమేనీ వ్యతిరేక టీ-షర్ట్ ధరించి నిరసన తెలుపుతున్న మహిళ యొక్క ఈ వీడియో పారిస్‌లో తీసినది; ఇరాన్‌లో కాదు appeared first on FACTLY .",
+    "url": "https://factly.in/telugu-this-video-of-a-woman-protesting-with-an-anti%e2%80%91khamenei-t%e2%80%91shirt-was-filmed-in-paris-not-iran/",
+    "source": "Factly",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 03:22:07 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 77,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "fcf3a61651e83391e4cd8d22b756d780_0",
+    "title": "What India’s NPA Data Reveals About Bank Recovery Strategies",
+    "text": "TL;DR India’s Non-Performing Asset (NPA) recovery landscape shows a major post-pandemic rebound. While Lok Adalats dominate in volume, mechanisms like the Insolvency and Bankruptcy Code (IBC) and SARFAESI Act deliver most of the actual recoveries. The overall recovery rate has improved, signalling better financial discipline and more efficient resolution strategies by banks. ContextAn NPA is [...] The post What India’s NPA Data Reveals About Bank Recovery Strategies appeared first on FACTLY .",
+    "url": "https://factly.in/what-indias-npa-data-reveals-about-bank-recovery-strategies/",
+    "source": "Factly",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 03:00:00 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 72,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "03ad6fe07978c7a9633ef22903d893ed_0",
+    "title": "The viral images show old protests against the judicial overhaul and for a hostage deal in Israel, not for Netanyahu’s resignation.",
+    "text": "Media has reported ongoing protests in Israel linked to the Qatargate scandal and broader opposition to Prime Minister Benjamin Netanyahu, including demonstrations focused on corruption, government accountability, and related political grievances (here, here, here) Amid this, a post circulating on social media shows a large crowd at a rally with Israeli flags, claiming that on [...] The post The viral images show old protests against the judicial overhaul and for a hostage deal in Israel, not for Netanyahu’s resignation. appeared first on FACTLY .",
+    "url": "https://factly.in/the-viral-images-show-old-protests-against-the-judicial-overhaul-and-for-a-hostage-deal-in-israel-not-for-netanyahus-resignation/",
+    "source": "Factly",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Mon, 19 Jan 2026 13:07:26 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 84,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "1a87ac3117607424218a46220a5be938_0",
+    "title": "This viral video of saints queuing to cast votes is not from the January 2026 Maharashtra municipal elections",
+    "text": "The Maharashtra municipal elections held on 15 January 2026 saw a sweeping victory for the BJP-led Mahayuti alliance, with the BJP emerging as the single-largest party and winning a dominant share of seats across 29 municipal corporations, including the Brihanmumbai Municipal Corporation (BMC). Amid this, a video is going viral on social media (here, here, [...] The post This viral video of saints queuing to cast votes is not from the January 2026 Maharashtra municipal elections appeared first on FACTLY .",
+    "url": "https://factly.in/this-viral-video-of-saints-queuing-to-cast-votes-is-not-from-the-january-2026-maharashtra-municipal-elections/",
+    "source": "Factly",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Mon, 19 Jan 2026 13:03:39 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 81,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "a304d72334070c4fcec5db8ee031c63d_0",
+    "title": "Fact Check: ईरान की संसद में अमेरिकी झंडा जलाने का वीडियो पुराना, हालिया तनाव से जोड़कर वायरल",
+    "text": "विश्वास न्यूज ने अपनी पड़ताल में पाया कि वायरल हो रहे इस वीडियो का ईरान और अमेरिका के दरमियान चल रहे मौजूदा तनाव से कोई संबंध नहीं है। यह मई 2018 का वीडियो है। पुराने वीडियो को भ्रामक दावे के साथ शेयर किया जा रहा है। यह वीडियो इससे पहले भी भ्रामक दावे के साथ जून 2025 में वायरल हो चुका है। The post Fact Check: ईरान की संसद में अमेरिकी झंडा जलाने का वीडियो पुराना, हालिया तनाव से जोड़कर वायरल appeared first on Vishvas News .",
+    "url": "https://www.vishvasnews.com/world/fact-check-video-of-burning-of-american-flag-in-irans-parliament-is-old-but-viral-as-a-link-to-recent-tensions/",
+    "source": "VishvasNews",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 13:27:10 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 87,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "a74944dd5d89df597e16ba4acdf0e186_0",
+    "title": "Fact Check: उद्धव ठाकरे का औरंगजेब को ‘भाई’ बताने वाला वीडियो फर्जी दावे से वायरल",
+    "text": "विश्वास न्यूज की जांच में सामने आया कि यह वीडियो पूरा नहीं है और इसके साथ छेड़छाड़ की गई है। फरवरी 2023 में दिए गए एक भाषण में उद्धव ठाकरे ने कश्मीर में शहीद हुए भारतीय जवान औरंगजेब का जिक्र किया था। उसी बयान के एक हिस्से को काट कर मुगल शासक औरंगजेब से जोड़ते हुए भ्रामक दावे के साथ फैलाया जा रहा है। The post Fact Check: उद्धव ठाकरे का औरंगजेब को ‘भाई’ बताने वाला वीडियो फर्जी दावे से वायरल appeared first on Vishvas News .",
+    "url": "https://www.vishvasnews.com/politics/fact-check-video-of-uddhav-thackeray-calling-aurangzeb-brother-goes-viral-with-fake-claim/",
+    "source": "VishvasNews",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 11:17:54 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 87,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "71f2403514d3508800f3d83257d73564_0",
+    "title": "Fact Check: दिल्ली के लक्ष्मी नगर की मारपीट का वीडियो छत्तीसगढ़ के रायगढ़ की घटना बताकर किया जा रहा है शेयर",
+    "text": "विश्वास न्यूज ने अपनी पड़ताल में पाया कि छत्तीसगढ़ के रायगढ़ में महिला पुलिसकर्मी से बदसलूकी की घटना सत्य है, लेकिन उसके नाम पर शेयर किया जा रहा वीडियो दिल्ली के लक्ष्मी नगर का है। The post Fact Check: दिल्ली के लक्ष्मी नगर की मारपीट का वीडियो छत्तीसगढ़ के रायगढ़ की घटना बताकर किया जा रहा है शेयर appeared first on Vishvas News .",
+    "url": "https://www.vishvasnews.com/viral/fact-check-a-video-of-an-assault-in-delhis-laxmi-nagar-is-being-shared-with-the-claim-that-it-depicts-an-incident-in-raigarh-chhattisgarh/",
+    "source": "VishvasNews",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 09:57:47 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 64,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "65cae07f579c9dd6107e9231924a9ec8_0",
+    "title": "Fact Check: राहुल गांधी ने पिता की समाधि से पैसे नहीं फूल उठाए थे, दुष्प्रचार की मंशा से वायरल हो रहा एडिटेड वीडियो",
+    "text": "नई दिल्ली (विश्वास न्यूज)। राहुल गांधी के एक वायरल वीडियो क्लिप को लेकर दावा किया जा रहा है कि वे समाधि पर चढ़े पैसे भी उठाकर अपनी जेब में रख लेते हैं। सोशल मीडिया के लगभग सभी प्लेटफॉर्म्स पर इस वीडियो को शेयर किया गया है। कई यूजर्स ने विश्वास […] The post Fact Check: राहुल गांधी ने पिता की समाधि से पैसे नहीं फूल उठाए थे, दुष्प्रचार की मंशा से वायरल हो रहा एडिटेड वीडियो appeared first on Vishvas News .",
+    "url": "https://www.vishvasnews.com/politics/fact-check-viral-video-claiming-rahul-gandhi-picked-up-money-at-memorial-is-fake/",
+    "source": "VishvasNews",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 09:47:46 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 82,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "e0ddfe239cd2ec09cc32988e96223b52_0",
+    "title": "Fact Check: यमुना नदी में नहीं दिखा कालिया नाग, एआई से बनाया गया वीडियो किया गया वायरल",
+    "text": "नई दिल्‍ली (विश्‍वास न्‍यूज)। सोशल मीडिया पर इनदिनों एक वीडियो खूब वायरल हो रहा है। इसमें कई फन वाले विशाल नाग को एक नदी में देखा जा सकता है। वीडियो में कुछ लोगों को भी देखा जा सकता है। सोशल मीडिया पर कुछ यूजर्स दावा कर रहे हैं कि यमुना […] The post Fact Check: यमुना नदी में नहीं दिखा कालिया नाग, एआई से बनाया गया वीडियो किया गया वायरल appeared first on Vishvas News .",
+    "url": "https://www.vishvasnews.com/ai-check/viral-video-of-kaliya-nag-in-yamuna-river-is-not-real-it-is-generated-by-ai/",
+    "source": "VishvasNews",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Tue, 20 Jan 2026 08:38:03 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 76,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "32c664c681cd18034f5aa9340b5085d8_0",
+    "title": "Fact Check: ट्रेन पर पत्थर मारते बच्चे का बांग्लादेश का वीडियो फर्जी सांप्रदायिक दावे से वायरल",
+    "text": "नई दिल्ली (विश्वास न्यूज)। सोशल मीडिया पर कुछ बच्चों का एक वीडियो वायरल हो रहा है। वायरल वीडियो में बच्चों को ट्रेन पर चढ़ते, ऊपर- नीचे करते देख सकते हैं। वहीं, एक बच्चे को ट्रेन पर पत्थर मारते हुए देखा जा सकता है। वीडियो को सांप्रदायिक दावे के साथ शेयर करते […] The post Fact Check: ट्रेन पर पत्थर मारते बच्चे का बांग्लादेश का वीडियो फर्जी सांप्रदायिक दावे से वायरल appeared first on Vishvas News .",
+    "url": "https://www.vishvasnews.com/viral/fact-check-video-of-a-child-pelting-a-train-with-stones-from-bangladesh-viral-with-fake-communal-claim/",
+    "source": "VishvasNews",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Mon, 19 Jan 2026 12:19:25 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 76,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "39931013246c2d15842d3e9138aebd36_0",
+    "title": "Fact Check: ईरान में प्रदर्शनकारियों पर फायरिंग के हवाले से वायरल हो रहा वीडियो सीरिया का है",
+    "text": "विश्वास न्यूज ने अपनी पड़ताल में पाया कि ईरान में हो रहे प्रदर्शनों से जोड़कर शेयर किया जा रहा यह वीडियो सीरिया का है। इस वीडियो का ईरान से कोई संबंध नहीं है, यह सीरिया के अलेप्पो शहर का वीडियो है, जहां सरकार की सेना और कुर्द बलों के बीच झड़पों के दौरान इसे रिकॉर्ड किया गया था। The post Fact Check: ईरान में प्रदर्शनकारियों पर फायरिंग के हवाले से वायरल हो रहा वीडियो सीरिया का है appeared first on Vishvas News .",
+    "url": "https://www.vishvasnews.com/world/fact-check-viral-video-claiming-firing-on-protesters-in-iran-is-from-syria/",
+    "source": "VishvasNews",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Mon, 19 Jan 2026 09:52:16 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 83,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "55c58b66ceab673524bde8364058a32f_0",
+    "title": "Fact Check: असम चुनाव में BJP की हार का दावा करती वायरल इंटेलिजेंस रिपोर्ट वाला न्यूज बुलेटिन डीपफेक है",
+    "text": "नई दिल्ली (विश्वास न्यूज)। असम में इस वर्ष मार्च-अप्रैल के बीच विधानसभा का चुनाव होने की संभावना है और इसी संदर्भ में सोशल मीडिया के अलग-अलग प्लेटफॉर्म्स पर एक हिंदी न्यूज चैनल का ब्रेकिंग बुलेटिन वीडियो शेयर हो रहा है, जिसमें दावा किया गया है कि आगामी विधानसभा चुनाव से […] The post Fact Check: असम चुनाव में BJP की हार का दावा करती वायरल इंटेलिजेंस रिपोर्ट वाला न्यूज बुलेटिन डीपफेक है appeared first on Vishvas News .",
+    "url": "https://www.vishvasnews.com/ai-check/fact-check-viral-intelligence-report-claiming-bjp-defeat-in-upcoming-assam-election-2026-is-a-deepfake/",
+    "source": "VishvasNews",
+    "source_type": "factcheck",
+    "credibility_score": 0.95,
+    "published_at": "Mon, 19 Jan 2026 09:02:07 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 78,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "a6c1c71e1d9184a4c0c69a7cfdbb3abc_0",
+    "title": "Trump’s Tariffs Don’t Come Close to Funding Everything He’s Proposed",
+    "text": "President Donald Trump has said over the last year that money brought in from his increased tariffs would pay for at least half a dozen initiatives -- from reducing the national debt to providing dividend checks to \"moderate income patriots\" -- but the revenue raised so far can't deliver all of them. The post Trump’s Tariffs Don’t Come Close to Funding Everything He’s Proposed appeared first on FactCheck.org .",
+    "url": "https://www.factcheck.org/2026/01/trumps-tariffs-dont-come-close-to-funding-everything-hes-proposed/",
+    "source": "FactCheck.org",
+    "source_type": "factcheck",
+    "credibility_score": 0.96,
+    "published_at": "Tue, 20 Jan 2026 23:54:02 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 69,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "d2fee5b112c13b26e72ef57fe9264617_0",
+    "title": "Trump’s Numbers, Second Term",
+    "text": "At the one-year mark of Trump's second term, we launch our \"numbers\" series, providing various statistical measures of his presidency thus far. The post Trump’s Numbers, Second Term appeared first on FactCheck.org .",
+    "url": "https://www.factcheck.org/2026/01/trumps-numbers-second-term/",
+    "source": "FactCheck.org",
+    "source_type": "factcheck",
+    "credibility_score": 0.96,
+    "published_at": "Tue, 20 Jan 2026 17:54:05 +0000",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 33,
+      "category": "factcheck_rss",
+      "fetch_timestamp": "2026-01-21T11:19:09.615553"
+    }
+  },
+  {
+    "id": "7e0d58f61356026f642055d051b8fcf4_0",
+    "title": "Trump doubles down on Greenland ahead of Davos visit, saying there is 'no going back'",
+    "text": "Trump was due to arrive at the World Economic Forum on Wednesday, but a minor electrical issue on Air Force One has forced his plane to turn around.",
+    "url": "https://www.bbc.com/news/articles/cvgr19m642zo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Wed, 21 Jan 2026 05:04:48 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 28,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "0db8125f234c56d60693381fc156e58f_0",
+    "title": "Driver killed in Spain train crash days after high-speed collision",
+    "text": "At least 37 people have been injured, five seriously, in a second crash, after Sunday's two-train collision in Andalusia.",
+    "url": "https://www.bbc.com/news/articles/c1m78xl0gmpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Wed, 21 Jan 2026 03:00:55 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 19,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "e949c81edfd9d03a446dfaa650f666f7_0",
+    "title": "UK homes to get £15bn for solar and green tech to cut energy bills",
+    "text": "The government has announced the details of its long-awaited Warm Homes Plan which promises to cut energy bills.",
+    "url": "https://www.bbc.com/news/articles/ckgj7me00p0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Tue, 20 Jan 2026 22:32:47 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 18,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "f6654d2ce2576c574d41f011e1d84f5e_0",
+    "title": "Why doing a mix of exercise could be the key to longer life",
+    "text": "Don't just focus on one activity - doing a variety every week gives you more health benefits, a study suggests.",
+    "url": "https://www.bbc.com/news/articles/cn0y9pqe2zro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Wed, 21 Jan 2026 01:17:52 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 20,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "263a7f81d1995f0b1dad7aa2e2dc776c_0",
+    "title": "Why is Emmanuel Macron wearing sunglasses indoors at Davos?",
+    "text": "The French leader drew attention for his rebuke of Trump's tariff threat - and also his choice of eyewear.",
+    "url": "https://www.bbc.com/news/articles/c4g050pdld3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Wed, 21 Jan 2026 04:14:41 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 19,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "701a124a905313eff95736c6498e80c8_0",
+    "title": "Air India crash plane had record of safety defects, campaigners claim",
+    "text": "Campaigners say they have evidence the plane had previously suffered a series of technical failures, including a fire.",
+    "url": "https://www.bbc.com/news/articles/czx1p47x589o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Wed, 21 Jan 2026 00:00:38 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 18,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "05f492dea553402970491b2e9e4d4792_0",
+    "title": "Global markets on alert as Europe to suspend approval of US trade deal",
+    "text": "The move follows renewed tensions between the US and EU, as Donald Trump pushes to acquire Greenland.",
+    "url": "https://www.bbc.com/news/articles/c4gwp2me3gzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Wed, 21 Jan 2026 02:12:03 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 17,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "d2d6a000bba10363531f5736c9ffa31f_0",
+    "title": "Full messages shared between Trump and European leaders",
+    "text": "Experts tell BBC what to read into private messages between US President Donald Trump and European leaders that have been shared publicly .",
+    "url": "https://www.bbc.com/news/articles/cz7ynwzn8pqo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Tue, 20 Jan 2026 16:48:27 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 23,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "7e5e04f74a42e231a23feea7ee1bc599_0",
+    "title": "Confronted over Greenland, Europe is ditching its softly-softly approach to Trump",
+    "text": "Transatlantic relations aren't broken, though they are damaged. And if Europeans want to try to cut through with Trump, they'll have to stick together, writes Europe Editor Katya Adler",
+    "url": "https://www.bbc.com/news/articles/c0lx7j1lrwro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Tue, 20 Jan 2026 08:09:03 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 29,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "b65b53958199ba9716da58eecd4269c6_0",
+    "title": "Greenland 'will stay Greenland', former Trump adviser declares",
+    "text": "Donald Trump's former chief economic adviser said the US president's actions are a negotiating tactic.",
+    "url": "https://www.bbc.com/news/articles/c98p6m0r53no?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Tue, 20 Jan 2026 10:36:28 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 15,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "7584e78841aab008d8ed7a57d3660f35_0",
+    "title": "Trump greenlit tiny Kei cars but will Americans actually buy them?",
+    "text": "The president wants to bring to the US tiny vehicles, like those commonly seen on the streets of Japan.",
+    "url": "https://www.bbc.com/news/articles/c17xvqlx8r8o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Wed, 21 Jan 2026 00:00:42 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 19,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "b09c709f6fef5a3bb5e1e800bdccc36b_0",
+    "title": "The Papers: Europe condemns Trump 'new colonialism' and 'Becks bites back'",
+    "text": "European leaders hitting back at Donald Trump's Greenland threat at the World Economic Forum in Davos dominates Wednesday's front pages.",
+    "url": "https://www.bbc.com/news/articles/cnvg2r32rnno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Wed, 21 Jan 2026 05:23:23 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 20,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "c7e504054c4d350c8dab6e004c61933a_0",
+    "title": "Locked exits, panic and desperate calls for help: Survivors tell of mall fire horror",
+    "text": "The BBC speaks to eyewitnesses and survivors of the fire that ripped through a busy Pakistan shopping centre.",
+    "url": "https://www.bbc.com/news/articles/c1ev4z4n5dzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Wed, 21 Jan 2026 00:03:08 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 18,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "3fc45be36d442a536cfc6dfd38e02e64_0",
+    "title": "Mum demands answers over son found dead with stab wounds in a Home Office flat",
+    "text": "Sheena Millar says she is still seeking answers despite a year-long investigation into the death of her son Mikhail.",
+    "url": "https://www.bbc.com/news/articles/cp9j0p1v247o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Tue, 20 Jan 2026 22:42:29 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 19,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "2c685220e03c752d8c18a58883e1144f_0",
+    "title": "Out-of-sorts Raducanu beaten at Australian Open",
+    "text": "Britain's Emma Raducanu is below-par in an Australian Open second-round defeat by Austria's Anastasia Potapova.",
+    "url": "https://www.bbc.com/sport/tennis/articles/c620l640jz2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Wed, 21 Jan 2026 05:19:51 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 15,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "52916b3c8d9815b9a45d4ee5e391e8fb_0",
+    "title": "Tourist helicopter goes missing near volcano in Japan",
+    "text": "A pilot and two passengers were on board the aircraft when it disappeared in cloudy weather, police say.",
+    "url": "https://www.bbc.com/news/articles/c394pp3zkwlo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Wed, 21 Jan 2026 03:59:52 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 18,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "abed172a341e546d7ea632dbd9fa59dc_0",
+    "title": "Jason Statham: I've taken a lot of stunts too far",
+    "text": "The 58-year-old has no inclination to step back from the physical demands of his work and says he's \"in for a penny, in for a pound\".",
+    "url": "https://www.bbc.com/news/articles/cn421lk5y70o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Tue, 20 Jan 2026 20:50:56 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 26,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "ab374c54cd93076b926c38fddab9a987_0",
+    "title": "Out-of-sorts Raducanu out in Australian Open second round",
+    "text": "Britain's Emma Raducanu is below-par in an Australian Open second-round defeat by Austria's Anastasia Potapova.",
+    "url": "https://www.bbc.com/sport/tennis/articles/c620l640jz2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Wed, 21 Jan 2026 05:19:51 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 15,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "e1257110f9cddc9c559800cfb5f52c6c_0",
+    "title": "'Good signs' or just buying time? Spurs remain divided on Frank future",
+    "text": "Many Tottenham fans have already lost faith in Thomas Frank - but did Tuesday's 2-0 win over Borussia Dortmund give cause for optimism?",
+    "url": "https://www.bbc.com/sport/football/articles/cj4lqy2np2zo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Wed, 21 Jan 2026 00:24:25 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 23,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "c7f076bcaa8584c95d061a52cf76e8d5_0",
+    "title": "'Tears in my eyes' - Jesus enjoys 'dream night' in San Siro",
+    "text": "Gabriel Jesus says he had \"tears in my eyes\" after scoring twice to help Arsenal win 3-1 at Inter Milan for a seventh successive win in the Champions League.",
+    "url": "https://www.bbc.com/sport/football/articles/cwy1wr2xryxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Tue, 20 Jan 2026 23:57:02 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 29,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "87e1ed76fe032f660096c9506e552824_0",
+    "title": "'Battered in Bodo' - is this more than just a blip for Man City?",
+    "text": "Manchester City suffered their very own \"hell of a beating\" moment in Norway on Tuesday - now Pep Guardiola and his players must turn around their fortunes in an increasingly trying January.",
+    "url": "https://www.bbc.com/sport/articles/crkr76gkxr7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Tue, 20 Jan 2026 21:59:32 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 32,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "1038378152c4bb9ae3b3d8140ffbdc47_0",
+    "title": "Littler beats Van Gerwen to win Saudi Masters",
+    "text": "Luke Littler wins the inaugural Saudi Arabia Darts Masters with an emphatic 8-5 victory over Michael van Gerwen in Riyadh.",
+    "url": "https://www.bbc.com/sport/darts/articles/cy8y4g6w0lgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Tue, 20 Jan 2026 20:29:44 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 20,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "9671027b2a2fe8181352c610c27f2a59_0",
+    "title": "'Modelled on a jellyfish' - Osaka backs up 'spectacular' outfit with win",
+    "text": "How Naomi Osaka's jellyfish-inspired outfit stole the show in her hard-fought Australian Open first-round win over Antonia Ruzic.",
+    "url": "https://www.bbc.com/sport/tennis/articles/c8d0yq0neq5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Tue, 20 Jan 2026 15:27:05 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 18,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "1582e16ac8c0a9e03cb2aefa5df71581_0",
+    "title": "India’s traffic chokehold: Bengaluru ranks second; Pune fifth in global congestion index for 2025",
+    "text": "Of the top 10 cities with the highest congestion in Asia, six are from India: Bengaluru, Pune, Mumbai, New Delhi, Kolkata, Jaipur. Chennai ranked 11th, while Hyderabad is placed 15th",
+    "url": "https://www.thehindu.com/news/national/india-traffic-global-congestion-index-2025-bengaluru-ranks-second-pune-fifth/article70532049.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 11:10:00 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 30,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "003e8534818c640f49399b0308c7f965_0",
+    "title": "In WEF, Davos, Jharkhand government signs a MoU with Tata Steel of over ₹11,000 crore",
+    "text": "As per the information shared by the Jharkhand Chief Minister’s Office, the partnership will bring advanced green steel technologies from the Netherlands and Germany to Jharkhand",
+    "url": "https://www.thehindu.com/business/in-wef-davos-jharkhand-government-signs-a-mou-with-tata-steel-of-over-11000-crore/article70529260.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 11:00:06 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 26,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "a45443f02e6f95c7a597912ff7a929b6_0",
+    "title": "WEF 2026: Adani Group sets out ₹6 lakh crore investment blueprint for India",
+    "text": "The Adani Group said the investments span Maharashtra, Assam and Jharkhand and reflect a strategic shift from standalone asset creation to integrated, technology-led infrastructure platforms",
+    "url": "https://www.thehindu.com/news/national/wef-2026-adani-group-sets-out-6-lakh-crore-investment-blueprint-for-india/article70532097.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 10:45:49 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 25,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "800af0129c6a83392233d6c7ca397677_0",
+    "title": "AI labelling rules nearing finalisation, says IT Secretary S. Krishnan",
+    "text": "In October, the government had proposed changes to IT rules, mandating the clear labelling of AI-generated content and increasing the accountability of large platforms like Facebook and YouTube",
+    "url": "https://www.thehindu.com/sci-tech/technology/ai-labelling-rules-nearing-finalisation-says-it-secretary-s-krishnan/article70531937.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 10:27:04 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 28,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "0a941bfe1648c875b6b48d66d447ed3c_0",
+    "title": "APMC to build state-of-the-art fruit and vegetable market at Singena Agrahara in Bengaluru",
+    "text": "Government mulling over shifting Kalasipalya vegetable market to Singena Agrahara, trade of perishables in Yeshwantpur APMC yard to be shifted to Dasanapura",
+    "url": "https://www.thehindu.com/news/national/karnataka/apmc-to-build-state-of-the-art-fruit-and-vegetable-market-at-singena-agraharain-bengaluru/article70521908.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 10:22:46 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 22,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "a1bb399cc398edd4532c3c42833a99bf_0",
+    "title": "T.N. Assembly condoles deaths of former MLAs",
+    "text": "Assembly Speaker M. Appavu, who read out the obituary references, condoled the death of former MLAs Sa. Panneerselvam and L. Ganesan.",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-assembly-condoles-death-of-former-mlas/article70532091.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 10:19:54 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 21,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "05d931068fab5948931bb2751d186f16_0",
+    "title": "Country is in a dangerous shift from cooperative federalism to coercive centralism, Karnataka Chief Minister Siddaramaiah",
+    "text": "Socialist thoughts are deeply rooted in the political history of Karnataka, Siddaramaiah said, adding that it has shaped Karnataka’s governance culture",
+    "url": "https://www.thehindu.com/news/national/karnataka/country-is-in-a-dangerous-shift-from-cooperative-federalism-to-coercive-centralism-karnataka-chief-minister-siddaramaiah/article70530744.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 10:06:01 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 21,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "36a126311ffba867f8d0f583360fdc1d_0",
+    "title": "Kerala Assembly polls: UDF eyes Dalit thinker Sunny M. Kapikad to challenge LDF hold in Vaikom",
+    "text": "When contacted, Kapikad confirmed that informal discussions have taken place regarding his possible candidature, though he said no formal communication has been received from the UDF leadership",
+    "url": "https://www.thehindu.com/news/national/kerala/kerala-assembly-polls-udf-eyes-dalit-thinker-sunny-m-kapikad-to-challenge-ldf-hold-in-vaikom/article70529656.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 09:51:49 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 27,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "79ba840a854dff0e6df3dfa8c6c4f86c_0",
+    "title": "All land measurement issues will be disposed of by January 31: Nitish Kumar",
+    "text": "Bihar Chief Minister Nitish Kumar directed the Revenue and Land Reforms Department to make necessary arrangements for adequate manpower and resources, along with ensuring intensive monitoring of the entire process",
+    "url": "https://www.thehindu.com/news/national/bihar/all-land-measurement-issues-will-be-disposed-of-by-january-31-nitish-kumar/article70529422.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 09:24:27 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 30,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "50aa69164a740a8d96a957f6e6312217_0",
+    "title": "Seven fishermen arrested by Sri Lankan Navy off Kodiyakkarai",
+    "text": "The fishermen were taken into custody along with the boats for allegedly fishing across the maritime boundary",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/seven-fishermen-arrested-by-sri-lankan-navy-off-kodiyakkarai/article70531982.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 09:19:54 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 17,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "475329f6b03790668789efd922bc2d68_0",
+    "title": "36 personnel, including 32 students injured in road mishap near Rajamahendravaram in A.P.",
+    "text": "The students and teachers of Government Model High School, Gundlapalli, in Nalgonda District of Telangana State were travelling in the two buses as part of an excursion trip",
+    "url": "https://www.thehindu.com/news/national/andhra-pradesh/several-injured-in-road-mishap-near-rajamahendravaram-in-andhra-pradesh/article70531921.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 09:01:32 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 28,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "c1d52cc5f823fdedb8c6943060af3267_0",
+    "title": "Wayanad landslides compensation: HC seeks stance of Centre, State",
+    "text": "The petitioners have sought compensation for their land under the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013, along with appropriate rehabilitation measures",
+    "url": "https://www.thehindu.com/news/national/kerala/wayanad-landslides-compensation-hc-seeks-stance-of-centre-state/article70530414.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 08:32:35 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 29,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "da4e0e8e55673b2d36d0fa592678f818_0",
+    "title": "Saved banyans of Chevella burn again",
+    "text": "A survey by the Nature Lovers Group then put the total number of trees burnt, damaged and uprooted at 101",
+    "url": "https://www.thehindu.com/news/national/telangana/saved-banyans-of-chevella-burn-again/article70530020.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 08:20:24 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 20,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "c86ebe42bbbd8a5ed7bb5010f4c432a5_0",
+    "title": "Warring couples can’t be allowed to settle their scores by treating courts as battlefield: Supreme Court",
+    "text": "A Bench of Justices Rajesh Bindal and Manmohan made the observations while dissolving a marriage between the couple who stayed together only for 65 days and have been separated for over a decade",
+    "url": "https://www.thehindu.com/news/national/warring-couples-cant-be-allowed-to-settle-their-scores-by-treating-courts-as-battlefield-supreme-court/article70531919.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 07:48:38 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 33,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "5fbc1dc5cab9917d3b9575afa7eb68c9_0",
+    "title": "H-NEW holds counselling session for drug consumers and their families in Hyderabad",
+    "text": "The primary objective of the session was to sensitise parents to the harmful effects of drug abuse, help them recognise early warning signs of substance dependency and emphasise the critical role of family support in rehabilitation",
+    "url": "https://www.thehindu.com/news/cities/Hyderabad/h-new-holds-counselling-session-for-drug-consumers-and-their-families-in-hyderabad/article70529499.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 07:48:26 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 36,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "f6148df4c939148052d900995bcc1223_0",
+    "title": "Charter of rights for People Living with HIV and ART to be placed before State HIV conclave",
+    "text": "The proposed charter seeks to ensure dignity and non-discrimination, privacy and confidentiality of HIV status, access to comprehensive health services, and functional accountability mechanisms across government departments",
+    "url": "https://www.thehindu.com/news/national/karnataka/charter-of-rights-for-people-living-with-hiv-and-art-to-be-placed-before-state-hiv-conclave/article70529481.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 07:03:41 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 27,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "d55f385c2e6c66529bca1c1e31606bed_0",
+    "title": "CCB arrests Nigerian national, recover synthetic drugs worth ₹5.15 crore",
+    "text": "The police are now trying to track down the source of the drugs and possible involvement of others in the crime",
+    "url": "https://www.thehindu.com/news/national/karnataka/ccb-arrests-nigerian-national-recover-synthetic-drugs-worth-515-crore/article70528978.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 07:02:35 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 21,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "6942809cf8b374e065fb370308e90bd0_0",
+    "title": "BDA@50: Why BDA’s foray into apartment housing has delivered uneven results",
+    "text": "In many cases, basic infrastructure such as approach roads, drainage networks and reliable public transport lagged behind construction, diminishing the attractiveness of the flats despite lower prices",
+    "url": "https://www.thehindu.com/news/cities/bangalore/bda50-why-bdas-foray-into-apartment-housing-has-delivered-uneven-results/article70526952.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 07:00:00 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 27,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "79fbe7a60f31d1048488df4f4ac21ef7_0",
+    "title": "The darker side of Madras in the 1860s",
+    "text": "Prison life today is often spoken of in hushed terms, where those inside manage to get what they want, from narcotics to deadly weapons. It is interesting that it was no different in the 1860s.",
+    "url": "https://www.thehindu.com/news/cities/chennai/darker-side-of-madras-in-the-1860s/article70530360.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 07:00:00 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 35,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "a26d9946fa1049a0548e14dfe99dcabd_0",
+    "title": "On the approach, outlook of Tamil Nadu’s Scheduled Caste leaders in late 1940s",
+    "text": "In the 1946 elections to various provinces, the Congress demonstrated its superiority over the Scheduled Castes Federation (SCF) founded by B.R. Ambedkar. In the erstwhile Madras Presidency, the party bagged 27 out of 30 seats allotted to SCs.",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/on-the-approach-outlook-of-tamil-nadu-scheduled-caste-leaders-in-late-1940s/article70530345.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 06:45:00 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 38,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "a701df299a4884600a0fa8e8a46e292c_0",
+    "title": "Narrating stories of the world’s women mathematicians, in portraits",
+    "text": "Woman in mathematics often find themselves up against a formidable glass ceiling. A new exhibition opens a window into the lives of 20 extraordinary women academics, including one from India",
+    "url": "https://www.thehindu.com/sci-tech/science/narrating-stories-women-mathematicians-neela-nataraj-yukari-ito/article70514732.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 06:00:00 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 30,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "f5488210dc1e596f24c935461046d4b2_0",
+    "title": "Chennai’s iconic annual fair at Island Grounds turns 50",
+    "text": "The 70-day-long India Tourism and Industrial Fair that began at the Island Grounds in the city recently turned 50 this year. The Sutrula Porutkatchi was conceived and named by former Chief Minister M. Karunanidhi. It began in the city in 1974 as the ‘Pongal Tourist Trade Fair.’",
+    "url": "https://www.thehindu.com/news/cities/chennai/iconic-annual-tourism-trade-fair-at-chennai-island-grounds-turns-50/article70530279.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 06:00:00 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 47,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "2bcacbd6a4a400c5c62bf6e421f58d25_0",
+    "title": "SIT notice on Harish Rao is an attention diversion tactics: KTR",
+    "text": "Rama Rao also questioned the silence of Union Coal Minister G. Kishan Reddy in the matter and sought to know whether the BJP was also party to the scam",
+    "url": "https://www.thehindu.com/news/national/telangana/sit-notice-on-harish-rao-is-an-attention-diversion-tactics-ktr/article70529658.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 05:14:53 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 29,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "5b20cb189cf10c1ffcd67f0fb03dc4dd_0",
+    "title": "National record holder pole vaulter, coach forced by Railways to pay to travel with kits",
+    "text": "Coach Ghanshyam said that pole vault poles are nearly five metres long and cannot fit into a luggage van without the risk of damage",
+    "url": "https://www.thehindu.com/sport/national-record-holder-pole-vaulter-coach-forced-by-railways-to-pay-to-travel-with-kits/article70531208.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 03:37:04 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 24,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "9d745ade22938d553f009d726d38839e_0",
+    "title": "India gifts first tranche of 60 pick-up vehicles to Nepal for March 5 polls",
+    "text": "The vehicles and other supplies gifted by India are part of the support requested by the Nepal government",
+    "url": "https://www.thehindu.com/news/national/india-gifts-first-tranche-of-60-pick-up-vehicles-to-nepal-for-march-5-polls/article70531083.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 02:40:18 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 18,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "424696ed8ce63b0eaa99f72e943f9bf2_0",
+    "title": "India among Russia's top foreign trade partners: PM Mishustin",
+    "text": "In the financial year 2024–25, total India-Russia trade reached an all-time high of about $68.7 billion, up sharply from roughly $13 billion in 2021, marking nearly a five - to six- fold increase over four years.",
+    "url": "https://www.thehindu.com/news/international/india-among-russias-top-foreign-trade-partners-pm-mishustin/article70531079.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 02:16:56 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 36,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "f9613a6bb9562ea05223ccc2cdcb9769_0",
+    "title": "DMK’s allies criticise Governor; AMMK, PMK critique T.N. government’s prepared address to House",
+    "text": "K. Selvaperunthagai, president of the Tamil Nadu Congress Committee, said the Governor’s action amounted to an insult to the Indian Constitution, the dignity of the Legislature, and the democratically elected Members of the Legislative Assembly",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/dmks-allies-criticise-governor-ammk-pmk-critique-tn-governments-prepared-address-to-house/article70529745.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 01:57:09 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 35,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "ba6779a61c4c51a4b64fbaa2f768071f_0",
+    "title": "Governor’s address commends Tamil Nadu government, Chief Minister’s leadership",
+    "text": "The address also lauds the “dynamic leadership” of the Deputy Chief Minister over the self-help group movement",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/governors-address-commends-tamil-nadu-government-chief-ministers-leadership/article70528847.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 00:57:16 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 17,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "2ef940967dd02e7afaf9683f47782990_0",
+    "title": "Governor’s address flags ‘grave concern’ over Centre’s adverse attitude towards T.N. over fund release",
+    "text": "It points to the continued denial of approvals and financial allocations for several essential projects",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/governors-address-flags-grave-concern-over-centres-adverse-attitude-towards-tn-over-fund-release/article70528852.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 00:25:05 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 15,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "c47f1328d03ecdbfe528a8f740d686eb_0",
+    "title": "Not hesitant to commit to alliance with DMK, but discussions must begin, says Congress leader Girish Chodankar",
+    "text": "Congress leader participates in the executive committee meeting of Tamil Nadu Congress Committee to discuss the preparatory work for the election campaign and the public rallies involving party leaders Mallikarjun Kharge, Rahul Gandhi and Priyanka Gandhi",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/not-hesitant-to-commit-to-alliance-with-dmk-but-discussions-must-begin-says-congress-leader-girish-chodankar/article70529205.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 00:23:16 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 36,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "af725c0b35502b609abbf4d9b50834d1_0",
+    "title": "Madras HC quashes FIR against BJP leader Amit Malviya, says Udhayanidhi’s remarks on Sanatana Dharma are ‘hate speech’",
+    "text": "The judge said the party to which Mr. Udhayanidhi belongs had repeatedly made statements against Sanatana Dharma, and hence, the overall circumstances leading to the present case ought to be taken into consideration",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/hc-quashes-fir-against-bjp-leader-amit-malviya-says-udhayanidhis-remarks-on-sanatana-dharma-are-hate-speech/article70530485.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Wed, 21 Jan 2026 00:15:52 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 33,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "306a7bb11b3cee1f8fc8d6f231d33b64_0",
+    "title": "Sunita Williams Retires From NASA After 3 Missions, 608 Days In Space",
+    "text": "The retirement, announced by NASA on Tuesday, came into effect just after last Christmas, on December 27, 2025.",
+    "url": "https://www.ndtv.com/world-news/nasa-astronaut-sunita-williams-retires-after-3-missions-608-days-in-space-10795957#publisher=newsstand",
+    "source": "NDTV",
+    "source_type": "news",
+    "credibility_score": 0.9,
+    "published_at": "Wed, 21 Jan 2026 07:21:37 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 18,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "32b6fe06be6dea22e926f33b8fd4dd65_0",
+    "title": "Delhi Approves Free LPG Cylinder For Poor Households Ahead Of Holi",
+    "text": "The benefit will be extended to ration card holders from economically weaker sections in the capital.",
+    "url": "https://www.ndtv.com/delhi-news/delhi-approves-free-lpg-cylinder-for-poor-households-ahead-of-holi-10795889#publisher=newsstand",
+    "source": "NDTV",
+    "source_type": "news",
+    "credibility_score": 0.9,
+    "published_at": "Wed, 21 Jan 2026 06:46:56 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 16,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "659315fb2f0802fc27cc1234487ac54f_0",
+    "title": "Supreme Court Declines To Interfere In Sameer Wankhede Promotion",
+    "text": "Sameer Wankhede, a 2008-batch IRS officer, gained national attention during 2021 Cordelia Cruise case.",
+    "url": "https://www.ndtv.com/india-news/supreme-court-declines-to-interfere-in-sameer-wankhede-promotion-10795746#publisher=newsstand",
+    "source": "NDTV",
+    "source_type": "news",
+    "credibility_score": 0.9,
+    "published_at": "Wed, 21 Jan 2026 04:54:38 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 14,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "b4ec356aa4f357eadb66eb3627ad69c3_0",
+    "title": "Stone Thrown During Parents' Fight Kills 4-Year-Old Son; Case Filed: Cops",
+    "text": "The stone accidentally hit the child during the fight between couple, police said. (Representational)",
+    "url": "https://www.ndtv.com/india-news/stone-thrown-in-parents-fight-kills-4-year-old-son-in-andhra-pradesh-case-filed-cops-10795453#publisher=newsstand",
+    "source": "NDTV",
+    "source_type": "news",
+    "credibility_score": 0.9,
+    "published_at": "Wed, 21 Jan 2026 02:04:07 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 14,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "bf3dd77b38d0a95725083368992175dc_0",
+    "title": "Ukraine Parliament Without Power, Water After Russian Strike",
+    "text": "Russian overnight strikes on Ukraine's energy grid has left the parliament building in Kyiv without electricity, heating and water.",
+    "url": "https://www.ndtv.com/world-news/ukraine-parliament-without-power-water-after-russian-strike-10795294#publisher=newsstand",
+    "source": "NDTV",
+    "source_type": "news",
+    "credibility_score": 0.9,
+    "published_at": "Wed, 21 Jan 2026 00:41:04 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 19,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "e26a660f2533406eee3e29872fcf684b_0",
+    "title": "UAE President Accepts US Invitation To Join Trump's 'Board of Peace'",
+    "text": "The UAE's president has accepted an invitation to join US President Donald Trump's \"Board of Peace\", the foreign ministry said Tuesday, the body meant to oversee post-war reconstruction in Gaza.",
+    "url": "https://www.ndtv.com/world-news/uae-president-accepts-us-invitation-to-join-trumps-board-of-peace-10795292#publisher=newsstand",
+    "source": "NDTV",
+    "source_type": "news",
+    "credibility_score": 0.9,
+    "published_at": "Wed, 21 Jan 2026 00:40:35 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 30,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-21T11:19:11.485758"
+    }
+  },
+  {
+    "id": "67adb699da97fbc0d545c92480ec1f18_0",
+    "title": "Trump's plane makes U-turn: US President's flight to Davos returns midair — what went wrong? - Times of India",
+    "text": "Trump's plane makes U-turn: US President's flight to Davos returns midair — what went wrong? Times of India Trump’s plane returns to US due to electrical issue shortly after takeoff for Davos CNN Trump’s Air Force One turns back to Washington after ‘minor electrical issue’ The Guardian Trump's Davos-Bound Plane Returns To US Base After \"Minor\" Tech Issue NDTV Trump's plane lands safely after 'minor electrical issue,' Davos trip to continue Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUDJwTjRaRmZjeEpXb2ZxMFpxb3hfM3o4Z3FxdGdTZUZDY19ib3l0TTk5SDFlNDlTVjBpSUFMVlRsYVlRdmI3VC1fWGFtQU1jajV5bFU1YjJ4eHRXV3AxZnNwNG0zdFRXbVRSTllvTGdvaDFWZHA4TUlmb1JmS1Zrc2FXcU16bVpVMjBnc3FIRU5SeWlRM0E5WmdrSlp6cGFGTU8wb0JQb01uaDV0NzdZZk9FTlVMUmxCTVNZOTZ6M09uNGFvTGk4RE5YVldiRzBMaGlHV05adFhGUnBsV2tuNWtZb2Nxc2w4dlJDZmdCVkNYNEE?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Wed, 21 Jan 2026 04:01:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 72,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "25bbf343d76e8e599e60b38ed8a0b091_0",
+    "title": "Man who assassinated former Japan leader Abe with homemade gun sentenced to life in prison - CNN",
+    "text": "Man who assassinated former Japan leader Abe with homemade gun sentenced to life in prison CNN Man who admitted killing Japan's ex-PM Shinzo Abe set to be sentenced BBC Shinzo Abe’s killer sentenced to life in prison over shooting of Japanese former PM The Guardian Japan Court To Rule Today In Ex-PM Shinzo Abe Assassination Case NDTV Ex-Japanese Prime Minister Abe’s killer sentenced to life Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMkZ4N0hYOVBhMzBObmw1UG5RRUYzMEtMVWtTSnNiZ3pqV2J0VjNtSTBpUXR3UWdvbUtEc3lsT1FYVFhrb2x1TWNQMTd6OXMtZnh2REdQVHllOFVSNUV2eVdOZjJobDRrbmp4VGttaFJtNmlHY0w4b3VpdlpGYWd0LUFPUXVFcFZrMHZFbC1IRQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Wed, 21 Jan 2026 04:37:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 67,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "9d03f2dc5cbf6440f1459724390457d8_0",
+    "title": "Why India is not in a rush to get on board with Trump’s ‘Board of Peace’ for Gaza | India News - Hindustan Times",
+    "text": "Why India is not in a rush to get on board with Trump’s ‘Board of Peace’ for Gaza | India News Hindustan Times Putin invited to Trump's 'Board of Peace', Kremlin says The Hindu UN comments on 'Board of Peace' as Trump reiterates proposal news.cgtn.com Full text: Charter of Trump’s Board of Peace timesofisrael.com Trump Wants His Peace Board Signed in Davos. Macron Declines Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ2U5RTVMLXh5T0dLUTAtQUtwaURUR3hSTVVDS0FFNXBjZzRuNkdmclAxRnFIekxUZjJrXzJRTGg1RW1QNkZyeTRuMFpRMVZYaGlSZTl4RUpNVy0wSDJOeVpsdmloVUczcU51RUlTbW9VaHdCMGlaazZ2MVA1dmM1eHQzd09vU1Fyai1QQVNtdzdVZVFQekJJaGZ6TXJsbC10akpQSlRVYzF3ZFhjVFhGaDdyQm1IZFZpRVdRa1Y2bG1FX1BGQVl0T2tRRjk4VXZvbDlXY1lxSk41Z9IB3wFBVV95cUxOMkdFSTNPYnhlWUlwNVdXaUhvcTFtbnlMeDdVSnpkU2I4c3UwX3laWUxaNnB6ODRCTU9CRkhSUWs4djdGLVc3N2ZKU1RWN29FNVVDQU16dXphcjBtRXRSV3NrdTdBVG0xWXdGMHdzM0pCOUhEb2dnbGdsazZucm9uY2YxUzFWVFJ2N3VRMlFfTGdEWDBwUDVuNV9EejV1Ym1TSm1ZT1dpYmdncWxoMGJydEZFYTNhcmc2LVF2RlExM0FTanQtZzlpZERfY1NmQTBfYjh3cTdfZDV0NnA0N0Y4?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Mon, 19 Jan 2026 18:01:15 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 65,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "0573c145d7a907278a9024c57d2630f5_0",
+    "title": "‘CBN Is Rare & Unique Piece’ - Gulte",
+    "text": "‘CBN Is Rare & Unique Piece’ Gulte Andhra Pradesh attracted 25% of FDI in India, Naidu says in Davos The Hindu Lokesh invites Iron Mountain to set up technology hub and centre of excellence Times of India Chandrababu Naidu Pitches Andhra As Global Investment Destination At Davos NDTV RMZ Group to invest $10 billion to set up GCC Park, data centre in AP BusinessLine",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nQTB6NFNsYlZwQV9YbkxZTWFmN0RPblhOMkZkTFhLVm8zb1FuY0xyNHdqem1GZUc2cHgzWUVSb1VDZjZ1X2g4bkFiS3NNV1AxbEx3eENCWS03bmkxOThRQkVFMVk4Uy0xTWV5NlFZQTRSZ0tqWkpZ0gF8QVVfeXFMTlhZWm5qd0owZDIyUkI0Rk0yZ2pnVVRWTnVFR0Y4LUNDMkNZQjlYVUxjOHc4aU5qMnp1ZVFRRUl2M3JyTng5eVpoTktQcERZVnRkNHVXSGlGYXRNMEhNb2RMMEFvVXFJOVVOTm50M1ZyUE0teE1vM0tMOF9YYQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Mon, 19 Jan 2026 18:03:10 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 64,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "a37e308628d4f275bea39ee29df3b626_0",
+    "title": "‘Is Mumbai traffic so bad?’: Indian CMs sign MoUs with Indian firms in Davos, spark outrage online - Scroll.in",
+    "text": "‘Is Mumbai traffic so bad?’: Indian CMs sign MoUs with Indian firms in Davos, spark outrage online Scroll.in Davos 2026: Adani Group Signs Pacts Worth Rs 6 Lakh Crore With Maharashtra NDTV WEF 2026: Maharashtra signs investment MoUs worth ₹14.5 lakh crore on first day at Davos The Hindu Tariff Hike Won’t Affect FDI, Says Fadnavis Times of India Maharashtra Secures Rs 14.5 trillion Investment On Day One Of World Economic Forum Annual Meeting Swarajyamag",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWDdXNXBZZVFzNXVRSGJYN2Vmcldqd1IxT0pobmRadmJQalR4R3VYem8xdjdmblREVmdCdDFUOVZuRVZ6NUxRWVZfSW1FMjJIdGdRZVpFU1ZzRHRHSVdtQXlpLXdMODhtLXk5aVJGV3NzUm5TYzRSdkRFUzBhUENvVnRpUkFaYXBpT2loZUR0b0ZMVFlqVXN4YUFsMFk5TVhXaFA3bGhaNkdYcTJSaEhMZkV0UkkwbHNVUnhLQjZROTdVM1l4Z0HSAcsBQVVfeXFMUG9zd2ROUnl4VmpCa19pVkNOdTR3S3FmU2pVTndkbTZsZ0hsd2dUaHVUdWNOeldadEQ0dWp6enloUlMxWmxablQyRThPX01nYTBlRy1QV0Nzcko5T19TTHdOZXQ2ZjRYSHFPUjlLZ0YxUjRSYkJ5NDE0TWdlWEw1Q1pJTzRCOENTQl90YU5NcWJNZnEtc1oxRGVrSmtKeFdGSTdWVkRSeTk3OEtYMnpPMGZKSlVuY01feTFCcFNzNXYwTWxHTDA3R1hHZkk?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 09:39:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 75,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "a70dffee71deb4fee40d0c410823bfa5_0",
+    "title": "UAE agrees to help develop Bharat Future City in Telangana - siasat.com",
+    "text": "UAE agrees to help develop Bharat Future City in Telangana siasat.com Steps initiated to integrate AI-led solutions in wide range of issues, says CM The Hindu FMCG giant Unilever eyeing GCC in Hyderabad Times of India UAE To Partner With Telangana To Build 'Bharat Future City' As Global Hub NDTV Pic Talk: Suave Revanth Touch Down In Davos For WEF! Gulte",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHgyY2x1MmJIQV9rTlBSS2E5WlBQR1JrYmVkQl9fS3AwR1dmcUhMOHpZYVY0NzI4V18zamhnQ0V1Yy1PcUNpZVZsck9USUNXWURpTHA4WVp1U0xNeW1oR1hJN0JCUkxlWVJ0NDdJM0t4czE0eFRkOGVfLWU5X0dVS1ptWGY1T3ZzazNCT24wQ2lGQV9Q?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 15:12:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 61,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "f83bf47cc4e12484af626f0b302b3a42_0",
+    "title": "‘Questioned over 40 pending death claims’: Colleague sets woman on fire in Madurai LIC building; AAO arre - Times of India",
+    "text": "‘Questioned over 40 pending death claims’: Colleague sets woman on fire in Madurai LIC building; AAO arre Times of India Madurai LIC office fire: Death of woman officer turns out to be colleague’s murder plot The Hindu Woman Believed To Have Died In Madurai LIC Building Fire Was Killed By Colleague NDTV New twist emerges in LIC office fire case; police say injured officer killed manager The Economic Times Madurai LIC Manager Death Was Murder, Colleague Held Deccan Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWHNZcXZodGJLTGJRclUycWJWVnBCcVF0c2ptMDdOeWdjQ1JobDItWTVMYkVibkZoRDFOTDJiS2NtWVVMSmQ2bXBoWGlQVFlFQ1lzWVdrU0ZtQUMzd3gxd2VHU3hyMk9zWnFCMWJKd1NLdUw1cnVvVy0yQ3dDTi1UeFEyWEtocnJZanBKa2tFOGlvcW5sMGtnWkNYWWYyVlhnVU1uNU5XY3g5bWpmR2tqcHZTdkFyNFNUb0lRNjEyYTJVQ3VQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 17:22:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 79,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "0a736e153a4b81713bd4734a8bf3c088_0",
+    "title": "He came, met Modi, left: UAE President's ‘3-hour’ Delhi visit that sparked buzz | India News - Hindustan Times",
+    "text": "He came, met Modi, left: UAE President's ‘3-hour’ Delhi visit that sparked buzz | India News Hindustan Times Bridging the Gulf: On India, defence ties with Gulf nations The Hindu India, UAE sign $3 billion LNG deal, agree to boost trade and defence ties at leaders' meeting Reuters UAE President's India Visit Deepens India-UAE Strategic Partnership Vision IAS PM Modi welcomes UAE president, family with traditional Indian gifts Times of India",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWXc4MDFIa3lKLWIydThkcmVRQXdDeXVlZWJNZUkwcEh0WllsVl92eGtPak9qZWNadUpZRnp2SXBmMjJZRmE3d0F5dkhObU0yQ1FMTE4zOXNKVEpvSF80ZTl0RG1SNExGaFRpOXFjWjF0dC1VV3ZqNTZHNUJHTDNNblJCTU5IbUVrejRKWEpUdnlBRTZYdmZEYlJzN1J6U2h5eFFCSVNlZGtnVUNFdC04YXBXUFpXU0R4Y0hLMkF6eU56TVFuaUItb2VJbFlDRV9FdkJ4S1VCc2JDLWUwcEV2ZjZLdE80R09odjBYRmlkNHBTLXVlNkRF0gH8AUFVX3lxTE9xUWdHZTV2REJpQ0FPV1NGTmltbkhvRUpUQmtWYWpRTElVNEJCODR2LUsteVdjbjZVZE5jdnRKYWJBMFFzQU5NdVdmNklxTEd1ZlZKWkZnMzZVMU0xN21mcV9qZlpCMTRvMXF0T1d1a3ZqWlFaZXJNQllXU3VsdHI4ZUhQZ0dmQmF2S1d5eHM3T25lMi00SDNOT1Vxa0dCOF9ER3BkQXVNNE1hc0xVNGZUM0NvcVFnSnp5M2JOaGVEME5hVTg4M0t4d092c3dKNWc0aUVnTUFvSm1VRHNwblE3cTVIUml1WVc0bHh6Z3dsUTE5TUZXaDI4VWc2bA?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 07:38:08 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 71,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "100fefc8a499297250b6c242a8d742df_0",
+    "title": "'Organised Pilferage Of Sacred Valuables': Kerala High Court Finds Systematic, Methodical... - Live Law",
+    "text": "'Organised Pilferage Of Sacred Valuables': Kerala High Court Finds Systematic, Methodical... Live Law Probe Agency ED Conducts Multi-State Raids In Sabarimala Gold Theft Case NDTV Sabarimala gold theft: SIT collects samples Times of India ED raids premises of Sabarimala gold heist accused; prime suspect Potti gets bail deccanherald.com Assembly Election 2026 Live: ED raids several places in Kerala over Sabarimala gold theft India Today",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPejBZZ2lTVXRiZFZRN3ZLV19MLUU1Y0p4LW5jck5rck9kbmJwM2ZRTUxXV1ZqaEwtUWpnb0NyT1B0Q1N1TV9teFJQOUczOVdWT2NCOE1sVXBLVzl3NDVfUjhoVU5VWHplZ3NnOUNqblpWOHZFMldkTlFid1o3SUxGeWllb2J4Mjc3dk02QU93UklBWUE3cVBNVVFTSnZVUXEzeXJOTS1SZnliSld3Wk4wTGNxQXBZblXSAbwBQVVfeXFMTzJFa1Fnem9iWFZsOFRCN1EtbXhoNDY0akpGYUp1NzlUcEN0b19PRHNkVXdSYklOZjlldFZTdlVMWmJHT2tYQ0FsR3BXZ1dVcGdqVnVVOEViRU9iYndXMXlYenVSQlFzOVBYUGdzVkdyNWh1ektlU3Bma2tjZmVjOXpBTFhiNXVncXBFdXZuN0JMSGthcWVNODhlOEp0b0s3OTN5eVRGeXYtdEpYM2lLRXJFZmdqZVYzQlZjTWw?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Mon, 19 Jan 2026 14:50:25 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 64,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "f1ee6d66ef62f93eb07f4b214e39df06_0",
+    "title": "Spain tragedy: Train derails in Barcelona days after high-speed rail collision; 1 killed, 37 injured - Times of India",
+    "text": "Spain tragedy: Train derails in Barcelona days after high-speed rail collision; 1 killed, 37 injured Times of India Driver killed in Spain train crash days after high-speed collision BBC President Xi extends condolences to Spanish King over train collision news.cgtn.com Second rail tragedy rocks Spain, as passenger train derails days after dozens killed in high-speed collision CNN ‘Quad bike hero’ hailed for carrying people to and from scene of Spain train crash The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPd29PeDJLX3cxNXI3alIzMDh5akhWU3FGX3pZdGkyWjFTSlRqc2d0TVhKSHNWX2ZVYW5aR2JZNDFQT3RiN1hzdTJteWRYejVXSWk3ZXRyVWxzVWs1Zm5ZV2hBVEFJZlhQT1RtY1o2bUpUa1hFUDQ1X05BSUltSTNJTzFKWXdjd0cwZ0wtelF3cURJbzFKcmJteHVub29Kb3VWXzBUOURldF9rSEdwa1p1a01COENiQWRuSXYxWnJZbHJ5Slh2ZV9JRUtWOENWYUVHUjkwT21YLXV6a2ZKQ0dOOXZpOE94eEFhQnVNazkyUzNYWW1XT25lTElZUlNNM1BnVlE?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Wed, 21 Jan 2026 01:50:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 74,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "9961d60a2cb933685e8ef1cd3ebdf8e6_0",
+    "title": "Stack of ‘accomplishments’, mugshots: Trump marks one year in office with dramatic conference | Hindustan Times - Hindustan Times",
+    "text": "Stack of ‘accomplishments’, mugshots: Trump marks one year in office with dramatic conference | Hindustan Times Hindustan Times 'America is booming’: Trump lists accomplishments as he marks first year of second term — top quotes Times of India Mugshots, binder clip and Hells Angels feature in Trump's one-year anniversary remarks Reuters Trump zigzags through wins, foreign policy in one-year anniversary remarks The Hindu ‘God Is Very Proud’: Trump Marks Anniversary With a Victory Lap The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZk1haGtJQWZKWUhEQlV4bnZWOEJGYlJVc0tHZGxlY05PNVdBQmNKYUc1TUQ0MWtxM0RhSmkwRmZlN3pEU2ZTb2RSQ01NUUNRLXRHNlZLSC1VWTdwcFpqWXhBejFyN2puQUVBSjhVMHNuUlR3a1BhQjhVbjM1bnZEVU00NC11NzVlX0hONzRyMUdPNERrNW9jYzZyM1NZN3ZCcDdIV0FEblFHcmFMSjNlN1QzUlZQcmR1NHB2Y3VGdFhreUFtcUdFRUhkbTYybi1lelhqQ3NHQnJtamFSZ3NMRlVXcEtnQzJSUXBxcnUyOHQ4dGkxQWFoajBWalBXMmJLcDVv0gGIAkFVX3lxTE1Bb2l1eUNGcERtdWVqMVZFSjlOT0NPbU1iVXM4NS1hZEFvWTM3Mi05LXhmd2doMXBGMVhwVmJWMkxEMlhPSkRCNVczSUtoUlR5dWxQWEUzLXpqOUtxTnI2M0FJdHpnZ3IxN05iUTBqV0I5WDUyNmZRQXQtalhHX19DWjVLbk1DcC1GRUxDd0g0cEp3WEZjMTNsMm42SzF0a0ZKdkRFOEwtTjZzRFlxV212R0JVaC1RaEd3VnZ4SW45WFp2WmNmN1Z4dDFUT1VrZWNiX3lUV1BDZF9LTnpDamV3b2IyQjlCVWduMTFIY24xcGUxNVoxX1ROMW1IN05za0MwODI5WkM4dQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Wed, 21 Jan 2026 01:05:28 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 78,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "a531c03cb160d752e4ca01061527bf6a_0",
+    "title": "Trump says US will wipe out Iran if it assassinates him - siasat.com",
+    "text": "Trump says US will wipe out Iran if it assassinates him siasat.com 'Whole country going to get blown up': Trump responds to Iran's warning amid unrest Hindustan Times U.S., Iran vow war in response to assassination threats against their leaders The Hindu Trump vs Khamenei: US president's 'wipe them off' warning to Tehran's 'will cut that hand' threat Times of India ‘Wiped off the face of the earth’: Trump escalates Iran tensions with chilling warning Mint",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMTdQb0F6WFlwalJLTEI1M3hnbWh5VUh4R3NsbWJGeUhYMkxuc1NzVEl1S24wWTZObUNqSmt3UlM0VDZxczk3ZjgxdVozWnNxWVdHYjlOWkhraUxLZEpiU1J0dzBPVWdJa2RHNHFJMjZuWnBZM3g3OFliY29pdjNia2FjWnNHSHJwTkpWSmI1OWE?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Wed, 21 Jan 2026 01:48:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 76,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "d60124d785e698828923d1ef728620c4_0",
+    "title": "U.S. forces seize seventh sanctioned tanker linked to Venezuela in Trump's effort to control its oil - The Hindu",
+    "text": "U.S. forces seize seventh sanctioned tanker linked to Venezuela in Trump's effort to control its oil The Hindu US forces seize a seventh Venezuela-linked oil tanker Al Jazeera US military seizes another Venezuela-linked tanker in the Caribbean deccanherald.com US seizes sixth sanctioned tanker it says has ties to Venezuela in Trump's effort to control its oil AP News Months-old videos show US military exercises, not seizure of Russia-linked vessel Yahoo News Malaysia",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZFhIblRsS0NhR3JxcjM5b0RfX01rd2dDRWcxa2NaYWRQMU9PbElGRFRUcm1oaUFsRGU1Z010VXptcE52TE5ZSnBJZ1NaX3NUekVrdndVTE05a0ZrQjNwSFhqSGJtVzhIMzVRUFdUcVlpRS1wdFl4TTc3ejFaRGhUcUxFc3RhMWIwbDQzWEVkUHE3RXVUSDRlUUY5YU83cXAxZFlCU3VpSFIxcEZTOXYzNlhzM2dpM0x4V25ldlFVTWxoc2NFcGI1c3p1aVdocVg1bnpsVThBc1FtWGVvN0k4Zkx3SzYzbU1YZjJVSzAxWVRmN0nSAfoBQVVfeXFMTlQxNkRzcHBpTEE5dHkySlZrTHVtUHJGa2xHQ1FRWFJuVzhjdU1ueGdmcDJkZlN1aTNtRV9keS11ZnZkcEFrazhoQUxTR2NZb0pramRvOGJWZWRYZWRCSHRYUnAyRzdDOHRMQXY4b0hQR012QlVvYk5UU0o1OS1mRC1ZSm1kR1dPaGJQM2FYOUVQQjM4VWFWN2JMZ2xOalVmQjBLWXJYdnZMWnBXZFlicjJ6UXRQSm1mV09idkgzbEFjTW1FVDdHZ0F0OGJ1THJxbk1DV1lzT1JuSFdPVlVyMXZmZE50eTJLTjRaVVNucVh4eUpRbk94NWhGUQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 23:31:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 72,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "44d4b101233bd31ec587af1550df983a_0",
+    "title": "Market selloff a message for Trump, says JPMorgan CIO as US equities see worst day in three months - Mint",
+    "text": "Market selloff a message for Trump, says JPMorgan CIO as US equities see worst day in three months Mint CNBC Daily Open: Trump's intensifying pressure on Greenland prompts investors to 'sell America' CNBC JPMorgan’s Michele Says Market Selloff Is Message for Trump Bloomberg.com Trump's tariff threats spark new fears of 'Sell America' trade Politico Morning Bid: Transatlantic tantrum Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQT3UxWDh2Z3pEc3hTeWVaVG5MaUM5X2ZWVVp4N2xjMUpBbWxvZ0FqTEg3WnR5RHI0QWhhdG1PN1JmVWM0SUtwU2lTQXRLSXFMeHhBYmhpSFUyc1BqMHZuMXZZMmNSZ3JpQUJudlBoUXdXZTk1b2pvVEYzbmRFbDRXakg3cnVUNGJsTW9nMnZORUtfNEROZGRoT01UQ2prOV80SVA3TnR6WXdLT3ZZaHdVTXNGYi1xUTJFaDNTRDhsT01RWGRDTVdaeE9VNnNTRTBjYWlQOVhLV3F0b3VEblpJMERQWXdXSWhWRjJPb2l5R1c4WTZuaXF5Q1dVQdIBgAJBVV95cUxNS1VmUEZ3Zl95eS02VzRQeG5IOEJNS2psNXdrRlFqWDZIWXZnaFpreElFd3pyaThwaXBaUUQ4Um9nWTJ1RGV0WEpFUngtN2hCaHZWcEl0UDJyRXR1aUhscjI0R2ZjRm9UZTBweVJIM0NqZS1LTmhpQlNmdU5sdktiQ1RBVVJDVlRmUjVqYXJ0N2VreHMzSXVFLTlpRXN2ZklVV3A3a2J4aHd3Z0NIVnhnWmZvYmVvZHE3NEg4UHZDZDQyNGVPSzl3VXEtN09HWGpwVTFwUTJVcmRDZFJURGxNMEVwVjVjRlVTS0l5RDlPSzU5ZkM5YzgtT2JYOXJ5UXkw?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Wed, 21 Jan 2026 02:23:17 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 59,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "5af1e8bca24aaace0a15ed6976a0c017_0",
+    "title": "World Economic Forum 2026 Day 2 LIVE: Gates and OpenAI team up for AI health push in African countries - The Hindu",
+    "text": "World Economic Forum 2026 Day 2 LIVE: Gates and OpenAI team up for AI health push in African countries The Hindu View Full coverage on Google News",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVlI1dWdXRW5VR29lYkNDYVVvQ1NOTjVqTTB5VEdqUjlENF81Rm1pQWNqQ3U0MzJhYkdsbGVOdGtQWE1HdTI2QThKdmV4MGR1cGNTQmF1enhibGwxNlR2b2xsaGYxTUtHbkN4d2QtWXNmN0JiTm1BXzh6VmVYVHdjS3gxSFgteWtWbUtLVmlrbnZMcWJUcFk2MDBnYTZ3X0hpSm1MWVV0UG5yN2hPbjdKRmdCQUdOaTlJMTQ2VkhEV21JSWfSAcoBQVVfeXFMUGJubHMtZ2llUndlSlNZbEU2djhFY25lSWdETFEta2JmQnVWcUFzeFBSdE9haVNEc2h5WVJZNlFxd3dQR2lZTzdhbzBOcElYYmpuYVROaW9hUXlwZEZNejZwN2JhY1MyM05CUmJvRGE4ZW9nZXE4QWJKZUFBcnpoM0pWYnI3N1Rwcl9tdVFWcVBkZlRHOG0zYUxkN2pDZ2k0TFhWelBDdk0xUU0zS0Rwa1lkd3lkZFVqQzloNGlidW5lUDhHU2Yxc0xwdw?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Wed, 21 Jan 2026 04:03:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 27,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "704dac09016f3ae7a408b6365ebcab86_0",
+    "title": "First Tick: Top global cues to watch in today’s trade - Moneycontrol",
+    "text": "First Tick: Top global cues to watch in today’s trade Moneycontrol Sensex Today | Nifty 50 | Stock Market Live Updates: Sensex tumbles 750 pts, Nifty below 25,050; all sect... The Economic Times Stock market today: GIFT Nifty up 30 points; key levels for Nifty, Sensex & Nifty Bank MSN Sensex, Nifty trading setup: Will Dalal Street indices crash again today? India Today Stock Market LIVE: Sensex down 780 pts, Nifty near 25,000; VIX leaps 9%; all sectors in red Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUGNoM1VNSVF4VS1DajNOdEhBR0xlQkxnei1ORHBFQ3RxamllU2gtMkVGd3czaXUxS0hjLU9KSndfdWgyTWwzb1Z1OVQ4amdNcHBaVC1pY1B5WnhvcS1IRnRJOEdoWDdDdXF2cFNmbFRFYnNEQjV4RTY1bDFRdV95Si1lM3IxZjFFeHFSbEFkeHVhWE52MXl0Wm5penMyelNPWVlWektoakZsbVF1SHI1cF9ESUlFRVZBc2FtTNIBwgFBVV95cUxNMmltYktKb2N1S0xLS3JMZndCNHFoS3pqbVVGVE4tWnhtcHlzRVN4bFJIWWNWQk12QjBtWWdyUGRsdmg0Rmd6TC1VMk1hMm1OYVozMXk4SXpSRU5vVFFIRXVsc1FoWGFIRERwVXAzSjl0TnN2aDVNS0ZPWTZxbnZxcW5JUEVMSmZzN1lYZ0lDY2Nhd1M2cGVES21PNktsdm8tNUZxZDlpcHU0cWNXeVpWbW1Cdzhmc0RzbTJVWVlLVlJhQQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Wed, 21 Jan 2026 01:34:35 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 82,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "fb7cf6d6c907bebfb8b69e0813993c02_0",
+    "title": "India’s largest company is caught in geopolitical tensions. But it faces the biggest challenge at home - CNBC",
+    "text": "India’s largest company is caught in geopolitical tensions. But it faces the biggest challenge at home CNBC Reliance shares down over 3.5% after Q3 earnings announcement The Hindu Reliance sees gains from quick commerce and FMCG investments The Economic Times RIL share price falls 4%, Rs 65,000 crore m-cap gone! Target prices post weak Q3 results MSN Reliance Industries Limited Earnings Missed Analyst Estimates: Here's What Analysts Are Forecasting Now simplywall.st",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTEdERy1HblNQcHF1RmM4RUpzaVdNckJVV3VNdExCeFBJQUszd3pvaW0xTDJJVTJUUUE5WDUwT0xCeXVDYXFDbkw0WklBZ3lDVmNUa0QtRHlxNGdEWUFxRnlWdzltY0I0Y1hPaGhMbkZlX3VJRnctVkoxLTd3cVJVeGlhVDNTVUlSN2tkOS1LMVVyaE5XUHkxaHk2TTRHS0NzVHBV0gGoAUFVX3lxTE1ZY3BwdnhJVDc3OFE2Z1oxN2ZBQzhwck1DM29tT0lRdGgza0o1Q1Zxb1BHOThnSzdfaTdaaThoR3Y1dXZyaWtTMlFyYzFnVGdXdEdBTzFnSkl5MzBZMXdid1dxai14b19NaGhOeDhSLUh5YWJBNm9ld1NmME9MakJGUFNXcE1JV2ZsWlhfazZ3SFlERTlJZWJHM25QRFNqR2J5U08yMi13ag?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Wed, 21 Jan 2026 03:56:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 71,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "bf05c55f8303a24b372a380daf0b813a_0",
+    "title": "Make your iPhone last longer with these simple battery-saving display tweaks — I use them all the time - TechRadar",
+    "text": "Make your iPhone last longer with these simple battery-saving display tweaks — I use them all the time TechRadar",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ0U4c2xsVkUtTTBxeGcxQmxXZlFNTTYwTkJEbEhsdm1kSWhXT3BpeHpvdm9PWVZORjVYRmVnd3hSV3Z3MWlZZHBQZDFKTFNza1NIa0Z6b094OXU3eWlwNTBJZ1VJQ0JhTVBFUGxBYW1kd3llX3NFcThiZEFxd25QbjZuV28ybFJEOTFHOC1PUnRJRGFqdENUbE5EdlRZRVppYWVWcE5xMWRiNklVZnQ2SnN1Ylk5eGJud2hXZjBHeTZYQ2lrc1FjZC1UY1EzdS13Rm9kVWVnVS0tZkxwdlI0OVRR?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Wed, 21 Jan 2026 03:00:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 19,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "9ceec463219608c6c8559c63e38a6642_0",
+    "title": "NodeJS creator says era of humans writing code is over, suggests next options for software engineers - India Today",
+    "text": "NodeJS creator says era of humans writing code is over, suggests next options for software engineers India Today ‘Era of humans writing code is over’ warns Node.js Creator Ryan Dahl: Here’s why The Financial Express Era Of Humans Writing Code Is Over: Node.js Creator Ryan Dahl OfficeChai",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRjRVSnVmNUtMd05wcEtHZ0NPRDlqb2h4WDJkU1NtNzFobEdMTTl1QlhWVkUzektVNkUwUm1QcmFPejJKWHpubEpfS2Z2TDhWRkZqUXFybk0zWktONmxjXzJzOFhUN1VlUzJyRW1CSXV2X3ZKYm16dkU3ZkkzSFAteU4zSFBhS3VialBHQ3dXQmhjZmN4VVN1WFBwQ2hPN1JlTGNEX0tTYzBuU3poN3VfWkpIYS1oZG8tVTdKN2Fkal95S194MEY0Z0RJQldPRjN2cDVoSTN2ZGpUTVFWeUFyYzZRbTVJUUhKbm40RGtyQkNramJBVEpnMVNB0gH_AUFVX3lxTE1OYzR4Mk5VU0FUSUVnSGdzS2doQUc3bEJuemhpS3NwNnlJQ2pIQ1ZsZ1lWVHBZN3FuWDYtR3FuZk91ZExxclZPTTNDNlh3bkFveGh3R3pMZll0a2NFaDFpS3FWSE5sblRtVkdrVlRFczRIcTBERVZ1UjJHa3J0MnFjMzNPc3pwSlpxZG5tNXEySVN4RHU1YWd4ZHJhNkVaZDV0NVNfZlFicmU1dkVXRjFIdHl1Q3RWZXc2TXh0VHlHRXczNzR1Nk54QlhmWW5tR21xU3pOZU9wd2RoRWJDbW5WTE9BcmtpQWxhM2FlRXd1SExqaXZSdmlsaDVFVEVERQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 08:48:23 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 47,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "f4d41005dde517f3fb14712488e838d9_0",
+    "title": "The 10 Best Home Theater Systems For Cinephiles - bgr.com",
+    "text": "The 10 Best Home Theater Systems For Cinephiles bgr.com Amazon Republic Day Sale: 5 Premium Dolby Home Theatre systems for immersive sound now at up to 80% off Hindustan Times Top 5 LG Home Theatres on Amazon: Powerful Bass and Clear Audio in Your Budget Herzindagi Top 10 Home Theater Systems Every Cinephile Must Own filmogaz.com Discover 5 Premium Dolby Home Theatre Systems for Immersive Sound at Up to 80% Off Observer Voice",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4STN4YldKSDN5bUFNZE5Yd2otN2dmSkZCQU9acW9wZW9ZM0lFeHhockJObzdIUkRPVFNScGEwWDhvVzNWcnFhSnBaZ2Ixd0ZRN0ZnMFhxYmJBVjVmT3lTNjhvY1Vpc1ZxR0s0dEEzSkZOb3M?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 21:02:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 73,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "22c4a7554a4d5425f6ea1302bca84846_0",
+    "title": "Vivek Oberoi denies claims he couldn’t perform physically demanding roles after suffering multiple fractu - Times of India",
+    "text": "Vivek Oberoi denies claims he couldn’t perform physically demanding roles after suffering multiple fractu Times of India Vivek Oberoi denies Bollywood exit rumours, calls 2004 accident blip in career India Today Vivek Oberoi's Fitness Trainer Recalls Actor's Near-Fatal Accident: \"Iske Wajah Se Woh Out Ho Gaye Industry Se\" NDTV When Vivek Oberoi’s met with an accident: Trainer Vinod Channa reveals why actor stayed away from film indu... Bhaskar English Did a serious on-set accident force Vivek Oberoi to quit Bollywood? Actor sets the record straight Hindustan Times",
+    "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOamlXamZTckJ2NHRlWEJpZDVNYWtoVEtXdVdsS0xvN1J1aG90aGFJc0lZbUIyYU5UUXpweXFWbWNFcEE3dzlpVXlPXzBfemszUXdyb1ZQVUIyMDIwVFROQXdFVlZBV2hUYU4wYlZHaWpRcGQtak9jZkg2Q3haTUItazNCM3VUd25yUDIzN2wyNmxqTGR0Q1BfRzV3cTJKMmlJMzdxbmdkeEZqenltRmJTNDU0ZVNFZGVqVi1lMDJnWkVDdXZsMEtqRUNUdy1PaF8xQVFpbWdDaTBCWUJsM2VkV2pLWVRYbm9uZmRqYTB4WUZUejVWRTVCamNkRXU4LVNyWmo2UG1OUkhnZ2dkeWxSalI2NlRYSVJ6dG9NZktEZXFjdFN0RmpYRVk0YS1JMXBqRW9LdUVreXBqenpvQlRwOVFxdw?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 16:38:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 87,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "f543667cb6d8088ac17155b860002c7f_0",
+    "title": "Raja Saab Impact: After Spirit, Now Salaar2 Damage Control? - M9.news",
+    "text": "Raja Saab Impact: After Spirit, Now Salaar2 Damage Control? M9.news Prabhas's 'Salaar 2' teaser to drop this week? NewsBytes Prabhas' Salaar: Part 2 – Shouryanga Parvam teaser to drop on January 25: Report Moneycontrol Are Salaar Part 2 rumours one last try to divert Prabhas fans from The Raja Saab's failure? Let's find out India TV News Fresh Buzz on Prabhas’ Salaar 2 Goes Viral 123telugu.com",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CNTZsZmxGaDRWdGhacnU2blNYbHdIRUpnbkpxelRSSU5tSGZTNXdPa1Z3SlcxWDg5SkZzZjR5TTNJblExM3R2X3FOQXdRNWlOeHcxZE13WFlzZUJJYm15NWdlZVhOWUxPb3JlNUdDTHVuNzJvbHVvY2VzRzd4QdIBgwFBVV95cUxOWjJ5SC1relJFX2pKMXhnZzVRV0NGdDVweDA0MlFIS3MxRnJ3aTA2STFSLWV5RmR0Ykh0YnNEX05YNElkMnVtdlNYOTBKczZzRmZoMEVnTHl5RENQTDdqTEZYdHVzY2Q1dmxnWjBKREVDb1J5dFAxWlppY09MbXlIVU0xVQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 14:30:53 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 66,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "cc6afaad2b435297b1703b3c9e8968e0_0",
+    "title": "'Thalaivar Thambi Thalaimaiyil' box office collections day 5: Jiiva’s film shows no signs of stopping; Cr - Times of India",
+    "text": "'Thalaivar Thambi Thalaimaiyil' box office collections day 5: Jiiva’s film shows no signs of stopping; Cr Times of India 'Thalaivar Thambi Thalaimaiyil' box office collections day 6: Jiiva film stays steady; Adds Rs 1.15 crore Times of India ‘Thalaivar Thambi Thalaimaiyil’ movie review: A superb Jiiva lights up Nithish Sahadev’s firecracker comedy The Hindu Jiiva’s ‘conditions follow Pannungada’ dialogue triggers backlash after Karur tragedy link Moneycontrol Explained: Jiiva's new film, the Karur stampede connection and his public apology India Today",
+    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPTFNva1VVMGR2M3k5TjZWQnVvNUkzSi1FcDVQMC1ITkx2djlpNGdqbkdOYW4zMVlvOGNpaERMakZKQkZzd29ZcGVTQ25sSnA1X2dUTUpXbzZsbTJWbDRqNWpYUjRzTy1PX18tYlBFUUhyZkFQVExYLWUwRHZUUzBMZjRSMXlFOHJpS2lzbTNEZTdkeXk2Q0xuVGw3aVNzTUJZci1EYUhDWExrMHYwRUhmVmZUdV9XYThvbXV0T1NfaUtqM3BBVEpFTXVOang4d0dZclR4ZkV5VTA1TGVDZlBXMVlIRUNlLUtLRndWeFk1TFN5R2lHaktlblB2eldJVXBydW4xWVVOMnFPb0RGMk5uUEcxb3poamhzX0NyQWFSNk9teEEtSldVSTBpa2RjREVCaXJQTzBQcw?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 07:29:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 80,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "48d72855626dc72501274df953a4148c_0",
+    "title": "Shah Rukh Khan and ‘Who is this uncle?’ comment at Joy Awards 2026 that set the internet and troll army on fire - gulfnews.com",
+    "text": "Shah Rukh Khan and ‘Who is this uncle?’ comment at Joy Awards 2026 that set the internet and troll army on fire gulfnews.com Hande Erçel reacts to a viral video of filming Shah Rukh Khan at Joy Awards 2026, asks 'Who is this... Moneycontrol Hande Ercel caught filming Shah Rukh Khan at award show; netizens call her a 'total fan-girl' - WATCH Times of India Turkish actress Hande Erçel's VIRAL video reveals she was filming Shah Rukh Khan during...; her reaction will Bollywood Life Who Is Hande Erçel? Turkish Actress Called Shah Rukh Khan 'Uncle' In Viral Instagram Post Times Now",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcy1IU0Zaa0lKYm13dTk5azN0Um9vR3pvYVZFc1F2MWE5QlpkbnRPeHRKQWQ1TkN4Yk5nU1V2R3VLTVBMcUk2UWJad0RzYWphVHNJa1hSUHh4Tm11a0wzMXY0Q2l6cVdsT2JjSURoVVJTZW1ROHBXRmgtNkhublBlUThldU5OOTB6QnAwcTRsem1Rc2lZUzRuRWdrcjhSemx6bThTTlpIOVNPZnBNdXBieVlvTnNtZjJVUl8xVWU4VWZZU2xEU3JsbUhVYjh4SDJVVnJfWVpzdjNyMGFpZlRtZlNIRVplTDBJY1Zz0gH7AUFVX3lxTFBSNjcyOVhFdlZHanhnX3poTkZ0cmJ4R2N6QzFaSjlBQ0ZreEtyZGdVQjVaeGJIMDVFdkxjb1VjNWZkblJaRTJYaGhGa1Q1RS02RnZGd3J1bGJ1bzRoTGlPNzhDcEdVQloyWDZGbjUzb3Y2azVuTm1nTVdvbnNDUFJKdTYwbkphSGZ6UU52enphNDg3U2RGMHBqZ0VreEczYnRKcHlnNEZVVmhlbEUzakVHMU44NjZqUFNPbWNoaDJ1TmNlQ1AwSk5iNlczUmFsLUtvVWNIY0kwaHBiT0VmTThOZGJiTllXbzlaNC00UzdEUENCZkpocU5xZWkw?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 13:21:32 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 101,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "68855c76755cec3f1432aef3c1d3deca_0",
+    "title": "Man City player ratings vs Bodo/Glimt: Rotten Rodri sees red while Erling Haaland frozen out on Norway homecoming as defensive disaster-class leads to major Champions League embarrassment - Goal.com",
+    "text": "Man City player ratings vs Bodo/Glimt: Rotten Rodri sees red while Erling Haaland frozen out on Norway homecoming as defensive disaster-class leads to major Champions League embarrassment Goal.com 'Battered in Bodo' - is this more than just a blip for Man City? BBC Erling Haaland slams 'embarrassing' Man City loss at Bodø/Glimt ESPN India Pep Guardiola: Something needs to change soon for 'fragile' Manchester City Sky Sports Manchester City Humiliated, Holders PSG Stumble, Arsenal Remain Perfect NDTV Sports",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPempPSTRCamd3dUF5ZEtsV3pYTlBmSzRySVBfMFhyV0pSLXJJNmppazFoR3BLbWRjWE5EQl9CbTlvQ291c1RoX3ZYSTRXZG93QUVMQmZuZHlULUsyMkpTYnVnaDdoYXZhcWM2VlI0a19uTERqeWJ1aFJiUHU0WjA0dGtVOXB1OGlrYU1hUk9UWGotV3JIUUVranloSGxKQm10aXVUY1RadGNTRWtqRUtJWg?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 19:45:20 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 78,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "6f7a4f228a7ca76c9b985ffc53337627_0",
+    "title": "'You'll struggle to remember': Sanjay Manjrekar explains 'World Cup' theory after India's ODI series defe - Times of India",
+    "text": "'You'll struggle to remember': Sanjay Manjrekar explains 'World Cup' theory after India's ODI series defe Times of India R Ashwin Minces No Words, Slams Shubman Gill And Co With Brutal \"Soft Cricket\" Verdict NDTV Sports India’s historic ODI series defeat to New Zealand ‘no big deal’, says Sanjay Manjrekar The Indian Express IND v NZ 2026: “This series will be forgotten,” Ashwin’s blunt assessment of India’s first-ever home ODI series loss to Kiwis Circle Of Cricket Sanjay Manjrekar says India's loss to New Zealand is 'no big deal': 'Only World Cup matters, not even Champions Trophy' Hindustan Times",
+    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZ20zSWFWR25iM04zUzlvMlEtU2xtMGlYMmd1SUtmSUVRQVFyU3JPSTRjeGU0V3ZhYmlUQlA5NTk0Nkhacm5ENFE4d0lDNmdiTS1RQldIeGFwdkJ2RExDR25Da1BneE1BaUJzRHJyMWljekE2TDAtcVZyemg4R083TE1JeWR2dHFCbmVCVkh2VWN2R2pPLTlxYm1xb2FNR0gtTXVYaVZndDJBNXdmcVljbTc3OTVHUkk3bi14aDc5aHNGNVR2bmh5OXkxTF91Qkdpc3Zsd3NiMC1FazRSdzhQSGZBR2JqYWtWUTM1SzBXMkFwbzBrN2VfVi1GNzlPVkVqMnh6UTZObDRnRVJfSnlGMEIwSkJuZ1lyazJ4dlpLOW0zVTZaWEthU3RDeG1VTVBBX3ZCZ2U0azg?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 23:30:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 98,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "b38e526cf3345085ea0efc809cd12367_0",
+    "title": "Top Pole-Vaulters Forced Off Train At Panvel For Carrying Equipment, Video Sparks Row - News18",
+    "text": "Top Pole-Vaulters Forced Off Train At Panvel For Carrying Equipment, Video Sparks Row News18 India’s leading vaulters stranded: Fined by the railways for carrying ‘poles’ Times of India National record holder pole vaulter Dev Meena, coach face humiliation; forced to pay to travel with kits deccanherald.com Stranded And Shamed: India's Top Pole Vaulters Forced To Deboard Train, Incident Sparks Row NDTV Sports Pole vault coach begs TTE with folded hands: A viral image that spoke of neglect India Today",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcUFFV0xaM2ZYbHA5SlJLQkRDcnlGdm9icFBGUmgydzNjTzJXdXc5Z3ExcXZJT1J6QXI4QTFZWjdQeEN1d2FVNlRhTThXSHEtdGczME50T3hOZ1lDUWd3eG54SWZPMHNZM18zZ2pkWjd2dlNsWW9zN1BkZE5jRDF0RGV3d3lTa2YtOTY4aHBkWVE5V0I2ZHN0eUZpLXNqNkdFc3lDek1STExzQWxmUWw0UHRpZlFtS0lnaGdCTW5SdzFuZ1dP0gHKAUFVX3lxTE1UdHZpc0FkQ2dwei1senRYR2p6NzY5N185aGVsOWlCSFNXWFVZRnFoWUg2NjBMeDlqR2hGNzdnZ2lBQ1l4LWoyX1ZGbE1jWkFiZE14ODlZaHpRUjI0NGs5NmRKQ2h5NVlvY0ZQY1NtYUpvSndnVXhBUXZ5R2k0d2YwcUcybEZaNEJMdklRbXVGMlR6TGFuakxPNWxWdGZXcVNic0p2Z1pnYnhzUzJodzN0RWpNSUFlZ2RCaU9ZZ0JNaHRBZld0eXhkQmc?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 10:25:05 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 79,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "53b7cb5711113b327ec407a92666d09d_0",
+    "title": "PowerPlay erosion dragging MI into unfamiliar WPL territory - Cricbuzz.com",
+    "text": "PowerPlay erosion dragging MI into unfamiliar WPL territory Cricbuzz.com Mumbai's mistakes have left them off the pace at the WPL ESPNcricinfo WPL: MI head coach Lisa admits teams batting in powerplay not clicking following loss to DC Tribune India WPL 2026: We were about 20 runs short with the bat, says MI skipper Kaur after third straight defeat AP7AM \"We were 20-30 runs short\": Harmanpreet Kaur after loss against Delhi Capitals thenewsmill.com",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRzdCdFFaZ2JBcnk1Rk9fd09QTWtvM3d6ckxHWXZPUUdZZmFIcHdqV0RGb0p0ay1DRXRPc1htdE9nSEpfdVNRYlhVQ0xGeE0xc2x2TnRDSF9JVzhFdEp5ZVAxWmd5NmdqZUM5NzlGY25uSW5OM3c1SE8zSkRlbnZtZjNYQkpHQXVKenU2QkRJcTQ3eTJCRjlqQjVteER4aEY0TjQ1a1BBaw?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Wed, 21 Jan 2026 01:07:35 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 72,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "36080f94bfc7d918aa19be2062180635_0",
+    "title": "Vertical continuation of seismic waveforms through shallow sedimentary structures with Neural Operators - ESS Open Archive",
+    "text": "Vertical continuation of seismic waveforms through shallow sedimentary structures with Neural Operators ESS Open Archive",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ORDdPODhjYzU1VlJnTlJBTGJOZ01ubGV1eG5BcS1MZkI2RFZRNVlRd2dadW05eVZNUjlUTzZrb2I5Z1l3QzlIUEhuYmhrNXpKWDl3eVI2ME5ZYzFjWWNJX1FBWUhkRUN5LVA0T3hIMHBfSTdFbDRZNmo0UXZxUQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 22:13:16 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 15,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "35460d30e620ec70a44bbee3d6172ab7_0",
+    "title": "Geological-Lithological Features of Namdok Coalmine and Directional Drilling Speed Modeling with Diamond Bits for Water-Inrush Detection - ESS Open Archive",
+    "text": "Geological-Lithological Features of Namdok Coalmine and Directional Drilling Speed Modeling with Diamond Bits for Water-Inrush Detection ESS Open Archive",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsdTRGMWNKTXZHbkRyM3N2X0tXVEZfbDlZdHFia1RheERWMVgwYnRMRFdqOFNKYXNULVFvRV9ueGdzSEYtMHZHTEdITy1pSGh3VlVGN1Rqd09BdC1oYmlZN1BvZUhQSWN0Ym9ZMUhLel9VX3Ffbm9FVElqTjlOdw?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 20:53:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 19,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "1ef5187e0a5c4dbb35253efa917ac36b_0",
+    "title": "Claimed lower-crustal and upper-mantle earthquakes in Tibet and California: Where are they really? - ESS Open Archive",
+    "text": "Claimed lower-crustal and upper-mantle earthquakes in Tibet and California: Where are they really? ESS Open Archive",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zOEJCUXNOTl92OFZpdU9hUGc5SmJTdkxJajJreUhEZldwN3BOVkl4bzFHLWxDWklvbXJ0aDJKRGJuZWNaSXY3cmppc090OXppUm90SnR3SkVkeVRjMWFFVVFfTjNwNEpRVUI0aFBHSDhzOTlUdE1QX21iZGlqUQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 19:52:47 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 16,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "4f74ec79124d748a925ce59cfa57ea90_0",
+    "title": "Doctor Explains Why Weight Loss Drugs Like Ozempic Are Truly A Medical Breakthrough - Health and Me",
+    "text": "Doctor Explains Why Weight Loss Drugs Like Ozempic Are Truly A Medical Breakthrough Health and Me Stress on diligent use of weight loss drugs, 'medication should be done judiciously' telegraphindia.com Is It Safe To Use Ozempic as Weight-Loss Shortcut? deccanherald.com Ozempic and Semaglutide: Dietitian explains everything you should know about weight loss drugs Moneycontrol Off the Scales by Aimee Donnellan review – inside the Ozempic revolution The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmFybXJQRnp2MVRzX2VVUDFBWElpdFJxcVN5b3NISE5EQnlNdXVjRXZ5ekdqMDA1dVk1bjVKY0oySk93cC04cV9Fa2I4RGZyLS1zNGhVd3NSdUdGVzlqM2tiNFJtRTRiOGlMLXUtZEs0b2J3SVFLeTdFcVVVZ3p0dG5JSjVjRnFpS3hSRWZIYkJQeDczeGVQOFRNbVN6dXJrX0kzakEyOEcwdHdCWlhsMTJCSjlldU1odWhiVUxKYTdZcXYyMEpMVUZ6OWwzOHV6VWZnZkVsNndZTDV4VUHSAeMBQVVfeXFMUEhJdHZRYUVGNWdLVzNacTRFeGZZc1RGR3VvOWRjQ05WcjVpWGFPU1VZNF9Ib0ZOSzBjeU5CRncyVFMtRTZLcV93NkVQVnJuUFVsWXR6S21XSFdDN1NBWFNEaTRFR1pwdTBMMXFJQXVqcmVvU2p6SF9ZSnYzUXZJVUgwdmlyN2VWY3d5bGhoLWtvVkxoa01qVHdNWkNLcUloR2NQaGFEWDQyTGtySXc5YkpPcFVmbDVUdDJKY3J3YUNIVFcwbW90SUJoZkxfaUJRZnpzRldsXzBmWnNJZWxycW5JQ1U?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 06:54:27 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 68,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "0174328e0d21bf96683b47baa0c69e08_0",
+    "title": "ICMR working on to develop single test to detect multiple diseases - Medical Buyer",
+    "text": "ICMR working on to develop single test to detect multiple diseases Medical Buyer ICMR plans single multiplex test to speed diagnosis and curb antibiotic misuse​ IndiaMedToday ICMR Plans Single Diagnostic Test to Detect Multiple Infections, Cut Treatment Delays Digital Health News ICMR eyes single test to detect multiple diseases, cut delays in right treatment Times of India",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHRVT1JJckkxZm51RU13dnNyX3FmeUlVbU5QbUp4dGxuZmJfN0xhWVFEZlE3QnMyRVYwVVZLRXl4SkRSakVjbTFNdUFTZENXcWpmeUhnNjFzbEZwU2VkcFQ5Xy0xTXhqcjY5RE1CWUhscWFxRFN6ZjJXM2FnOVdPQ2hEemxsTEYyRHVRNF9hX2FqUmtiRFh5VWRR?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Wed, 21 Jan 2026 02:33:48 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 57,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "7c58a21d84980a9aaa660cbe84737cb7_0",
+    "title": "Scientific Innovations from 2025 - European Medical Journal",
+    "text": "Scientific Innovations from 2025 European Medical Journal 2025: Looking Back, Advancing Forward Mirage News",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcnpQWWpuMVFvQzFWaVhUR0JuX0JCanFOcWR4d2gzMW5BaEtUaHM2UXNpbzdMUlk3QTFZcml0STkxM20tY09fVFU0RV92enFRVVNjYmRycjg4YXhQTWNibDhPdGJZYXVnVFowbjh5WGh4akFPTExxMTFuX0RuTi1VblFkTUd6VnNldjdFUi0wUkR2dw?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 20 Jan 2026 07:36:51 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 14,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "bec22fb98912353fa78125938169d2e0_0",
+    "title": "EPFO Noida is demanding I travel 2,500km from Kerala to fix their own server error. Help me gain visibility! (Appeal: MOLBR/E/A/26/0002316)",
+    "text": "I am caught in a bureaucratic nightmare. My former employer (HCL Trust) successfully transferred my PF accumulation of ₹18,079 to EPFO Noida in 2022. I have the bank transaction ID (GIB/000080082450) and official confirmation. However, EPFO Noida’s system still shows my balance as ZERO. They admit it is a \"reconciliation error\" because their digital records didn't update correctly. Instead of fixing their own glitch, they have officially asked me to physically visit the Noida office for \"verification.\" I am in Kerala. They want me to travel across the country to hand-deliver a digital receipt they already have. I've filed an appeal, but they won't budge. I've posted the full proof on X (Twitter)—links are in the first comment below. Please upvote this to help me stop this harassment! submitted by /u/Aswin2700 [link] [comments]",
+    "url": "https://www.reddit.com/r/india/comments/1qii2np/epfo_noida_is_demanding_i_travel_2500km_from/",
+    "source": "Reddit r/India",
+    "source_type": "news",
+    "credibility_score": 0.7,
+    "published_at": "2026-01-21T00:00:45+00:00",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 133,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.335811"
+    }
+  },
+  {
+    "id": "a75fd086030d03adce408b83bab01361_0",
+    "title": "Let’s be honest: Life is cheap in India, and the \"Stay and Fix It\" narrative is BS",
+    "text": "I’m just going to say what everyone is thinking but nobody wants to admit.. ​Human life simply does not matter in this country. The recent news of the Noida techie who drowned is just another Tuesday for us. We will post about it, we will express our outrage​ for 48 hours, and then we will move on. Nothing is going to happen. No high-ranking official will lose their job, no system will be overhauled, and no accountability will be fixed. The bureaucrats and politicians responsible for this negligence? They’re already back to their routine, completely unfazed. While they loot the country, their kids are thriving on that corruption money...most of them are already abroad or planning to leave, living the \"Western life\" while their parents keep this country in the gutter. And then there’s the cycle of aspirants. ​We have millions of lower-middle-class guys and girls wasting their prime years studying for garbage exams like the UPSC. Let’s be real about the motivation, ​for the vast majority, it’s not about public service. It’s about power and the opportunity for corruption. A handful will clear it, become the very bureaucrats we hate, and the cycle of corruption continues. Someone else will die due to a lack of infrastructure, and the new batch of officers will look the other way just like their predecessors. I’m so tired of people guilt-tripping those who leave by saying, \"Stay and fix the system.\" It’s total bullshit. I know someone personally who bought into that dream. They left a great life in the US and came back to India in the early 2000s with the genuine intention of making a difference. To this day, they regret that decision heavily. India didn't change; if anything, the systemic rot has only gotten worse over the last two decades. If you are living in India right now and you have even a 1% chance to leave.... ​take it. ​Don't look back, and don't let patriotism o​r family pressure ​trap you in a place that doesn't value your breath. At least most European countries have laws against racism, India you have no accountability at all. But I know leaving isn't possible for everyone. If you are stuck here and realize the system is never going to change, please, do not have kids. Don’t bring a new life into this hell hole just to have them struggle for basic safety, breathe toxic air, and eventually be crushed by the same corrupt machinery. The kindest thing you can do for the next generation is to not force them to live through this. submitted by /u/Original_Crew4693 [link] [comments]",
+    "url": "https://www.reddit.com/r/india/comments/1qibd4q/lets_be_honest_life_is_cheap_in_india_and_the/",
+    "source": "Reddit r/India",
+    "source_type": "news",
+    "credibility_score": 0.7,
+    "published_at": "2026-01-20T19:47:08+00:00",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 435,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.337153"
+    }
+  },
+  {
+    "id": "7a69009a8c427d1fc0d293b83c4fe6b4_0",
+    "title": "Our country is rotting, and there doesn't seem to be a light at the end of this tunnel",
+    "text": "In recent days, there have been atleast a dozen deaths from different parts of the country due to gross incompetence of the state, corruption among the ones responsible and negligence of common people blinded by political propaganda on either side of the political spectrum. If the government cannot protect its citizens from drowning at night due to low visibility and lack of preparedness of authorities to save him, while a dozen people die due to drinking water in the so called \"Cleanest City of the Country\", then they are no better than the ones who were ruling 100 years back. And what I absolutely hate is the tremendous delusion among government and masses alike, when they claim to be the vishwaguru and peace mediators and the largest growing economy. Keep that under your ass if you cannot provide basic amenities to even an average citizen, leave aside the poorest who are doing much worse. Although I won't blame the government entirely, nobody even gives a flying fuck as long as they are served news porn labelling different communities as threats to each other, or it happens to themselves and also the opposition which has no business being the opposition if all they do is try to capture power rather than caring about common citizens. Whataboutery, Whataboutery and Whataboutery. I have always been proud of being born in this country and I still am, but I just cannot see a ray of hope, not from government, not from media, not from civil society or the judiciary, which is the guardian of our rights. Perhaps the old will one day go down to make way for the new is all that I can hope for now I agree with Dhurandhar's quote \"Hindustan ka sabse bada dushman khud Hindustan hi hai, Pakistan to dusre number par aata hai\". yes it is our blindness towards wrong which is the biggest enemy, external forces are atleast something against which we are united, but not against Institutional corruption and ignorance Jai Hind! submitted by /u/Mindless_Register_96 [link] [comments]",
+    "url": "https://www.reddit.com/r/india/comments/1qi1sx0/our_country_is_rotting_and_there_doesnt_seem_to/",
+    "source": "Reddit r/India",
+    "source_type": "news",
+    "credibility_score": 0.7,
+    "published_at": "2026-01-20T13:59:04+00:00",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 341,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.337153"
+    }
+  },
+  {
+    "id": "62338ee24b8da259670bfe6c787d020b_0",
+    "title": "[URGENT] HDFC Bank refusing to initiate Chargeback for ₹1.3 Lakhs despite 12-hour cancellation proof. Need Advice!",
+    "text": "Hi everyone, I’m in a very stressful situation and need some guidance on how to deal with HDFC Bank regarding a transaction dispute. The Situation: On 23rd Dec 2025, I made a payment of ₹1,30,000 to a merchant named \"Caribbean Holidays International\" for a membership. Within 12 hours (on the morning of 24th Dec), I sent them a formal cancellation email asking for a full refund as I decided not to proceed. The Problem: The merchant verbally refused the refund over the phone, which is a violation of Consumer Protection laws (Unfair Trade Practice). I filed a dispute with HDFC Bank and provided the Cancellation Email as proof. I also filed a complaint with the National Consumer Helpline (NCH) and shared the Docket Number with the bank. HDFC Bank's Response: HDFC has been extremely unhelpful. They keep sending robotic replies asking me to \"get a Credit Note from the merchant.\" I explained that the merchant is refusing to cooperate, which is exactly why I am asking for a Chargeback. The bank has now closed my case without resolution. I’ve tried escalating to their Nodal Officer, but they just repeat the same template response. Evidence I have: Email sent within 12 hours of the transaction. NCH Docket Number. Signed Dispute Form (TDF). Questions: Has anyone successfully won a chargeback case where the merchant refused to give a credit note? Since HDFC has closed the case, should I go straight to the RBI Ombudsman or try Twitter escalation first? Are there any specific RBI guidelines or Mastercard/Visa rules I can quote to force them to open the investigation? I am losing hope as this is a huge amount for me. Any help or advice would be greatly appreciated. #HDFCBank #CreditCardDispute #ConsumerRights #Banking #India #Fraud submitted by /u/daexviper [link] [comments]",
+    "url": "https://www.reddit.com/r/india/comments/1qi17vw/urgent_hdfc_bank_refusing_to_initiate_chargeback/",
+    "source": "Reddit r/India",
+    "source_type": "news",
+    "credibility_score": 0.7,
+    "published_at": "2026-01-20T13:33:51+00:00",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 297,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.337153"
+    }
+  },
+  {
+    "id": "29a332e7b42d7dd5eeebb0a5da9f0639_0",
+    "title": "Sambhal CJM Vibhanshu Sudheer Transferred, Had Ordered FIRs Against Several Police Officers",
+    "text": "the original article is in Hindi in the link below https://www.timesnowhindi.com/cities/transfer-of-cjm-vibhanshu-sudheer-sparks-questions-amid-sambhal-violence-case-article-153479969 English translation of the article The Chief Judicial Magistrate (CJM) of Sambhal, Vibhanshu Sudheer, who had ordered the registration of FIRs in the Sambhal violence case, has been transferred and sent to Sultanpur. He has now been removed from the post of CJM and assigned the responsibility of a Senior Civil Judge. This transfer has raised several questions regarding the judicial process and administrative decisions. CJM Vibhanshu Sudheer Transfer: CJM Vibhanshu Sudheer, who had ordered FIRs to be registered against several police officers including CO Anuj Chaudhary in the Sambhal violence case, has been transferred. He has been posted to Sultanpur and will now serve as Civil Judge (Senior Division). Notably, the post of CJM is a senior position in the judiciary with extensive administrative and judicial powers. In such circumstances, his transfer has sparked many questions. Incident of November 24, 2024 It is worth noting that in the case of violence that occurred in Sambhal district in November 2024, the CJM had taken cognisance of the matter. On a petition filed by a person named Yameen, the court of Vibhanshu Sudheer had directed the registration of an FIR against the then CO Anuj Chaudhary and other police personnel. The petitioner, Yameen, alleged that his 24-year-old son Alam was shot by the police in the Shahi Jama Masjid area on November 24, 2024, when he left home to sell rusk, leaving him seriously injured. 12 Police Officers Named as Accused The petition stated that the firing was carried out without any provocation and that the police, under the pretext of controlling violence, targeted an innocent youth. Additionally, the petitioner alleged that after the incident, the police failed to conduct a proper investigation and also showed negligence in taking the injured youth to the hospital. A total of 12 police officers were named as accused in this case, including Sambhal Kotwali Inspector Anuj Tomar. submitted by /u/Aggressive-Gene-9663 [link] [comments]",
+    "url": "https://www.reddit.com/r/india/comments/1qiazyy/sambhal_cjm_vibhanshu_sudheer_transferred_had/",
+    "source": "Reddit r/India",
+    "source_type": "news",
+    "credibility_score": 0.7,
+    "published_at": "2026-01-20T19:33:59+00:00",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 329,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.337153"
+    }
+  },
+  {
+    "id": "0e54096f321989605b7efae516629979_0",
+    "title": "Tap water contamination is a pan-India issue, but stays invisible until it becomes a crisis. Here’s my small civic attempt to fix that.",
+    "text": "There have been multiple credible reports of municipal tap water contamination in India in recent weeks that go beyond isolated complaints and point to real public health risks. In Indore, we read about hospitalisations and deaths linked to contaminated water. In Delhi, ground reports showed sewage-mixed water coming straight from taps: water you could clearly see and smell was unfit for consumption. In many of these places, water issues were present for weeks or months before they turned into a crisis. Only after people fell sick did the problem receive wider media attention. At any given time, there are likely many areas where water issues exist — either municipal water doesn’t reach homes reliably, or it does but isn’t fit for drinking. These problems are hyper-local. People quietly work around them, so they rarely reach media or authorities. A common theme in the coverage is that local water safety issues don’t become visible at scale until people fall ill, because complaints are scattered and not aggregated anywhere. Do we really need to wait for a crisis to know there’s a problem? Do we need to wait for lab reports when water is visibly dirty or smells foul? I don’t think so. This led me to build Citizen Water Signal - a small civic platform where anyone in India can anonymously report how municipal tap water looks and smells before any treatment , in about a minute. https://citizensignal.site This is an attempt to crowdsource individual water reports and, through numbers, let patterns emerge - so journalists, communities, and (hopefully) authorities can see problems earlier, before they escalate. It’s not final or perfect. It’s a starting point for a citizen-led initiative. Its usefulness depends on YOUR participation and honest reporting, both good and bad. Feedback, critique, and suggestions are genuinely welcome. There are only about 38 reports so far. If you find this idea useful, feel free to contribute a data point & help spread the word. submitted by /u/pingoz [link] [comments]",
+    "url": "https://www.reddit.com/r/india/comments/1qi1bhg/tap_water_contamination_is_a_panindia_issue_but/",
+    "source": "Reddit r/India",
+    "source_type": "news",
+    "credibility_score": 0.7,
+    "published_at": "2026-01-20T13:38:13+00:00",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 330,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.337153"
+    }
+  },
+  {
+    "id": "3e3914f01727579d4b04a9328c08331a_0",
+    "title": "I looked at Airtel’s Appellate Authority statistics, and the numbers surprised me",
+    "text": "Recently I filed a complaint with Airtel and, as usual, they responded with standard copy-paste replies and marked my issue as resolved. Nothing was actually resolved. Since this did not work, I decided to escalate the matter further and took it to the Appellate Authority. My issue is still under resolution, but I decided to go through Airtel’s website, to read the fine print of the mobile plan, since I am a Chartered Accountant and I understand these words and wanted to argue certain aspects legally. While going through the terms and conditions, I landed on a page where Airtel publishes quarterly statistics of Appellate Authority cases received, disposed, and pending, circle-wise. What I saw there genuinely surprised me. Airtel Appellate Authority Statistics For most circles in India, the number of appeals per quarter is zero. In a few circles it is one or two. This is Airtel, a company with crores of users, roughly 30–40% of India’s mobile subscribers. Dropped calls, billing issues, service outages, and broadband problems are everyday complaints, these numbers were hard to believe. Most complaints are closed with vague explanations, partial fixes, or generic responses, and the system treats them as resolved. When customer care closes a ticket, most users assume that is the end of the road. This is exactly why these numbers look so clean. Under TRAI rules, every telecom operator must have a two-level grievance redressal system. First, you raise a complaint with customer care. If that complaint is not resolved satisfactorily within a defined time window, you can escalate it to the Appellate Authority. The escalation has to be done using the original complaint reference number, and through a separate process that is not spoken about in the app, emails or on calls. Airtel Appellate Authority Contact Details Jio Appellate Authority Contact Page There is also National Consumer Helpline where customers can escalate issues outside the telecom operator altogether. These are pre-legal option for consumers to settle their grievances with companies. However, the government officials expected to mediate, never participate here, and this portal is slowly becoming less useful. Large companies like Amazon and Airtel don't even care to respond to the grievances raised on this portal, because who is watching? National Consumer Helpline There is also CPGRAMS, (or PMO Grievance Portal - two websites linked to the same portal) where people can raise complaints against Government authorities. Public Grievance Portal / PMO Grievance Portal For EPFO related grievances, they have EPFIGMS Portal. This is worst portal. They took 2 months to respond to query and closed it within 2 minutes with a standard response. I am still fighting with them, by escalating the issue through CPGRAMS. EPFIGMS Portal For Income Tax, you can raise a grievance after logging into the portal. This is effective to some extent for AO related issues, although they respond after 1-2 months. If your complain related to CPC or IT Team, you will get standard responses. For GST related issues, you can complain through GST",
+    "url": "https://www.reddit.com/r/india/comments/1qhvv6s/i_looked_at_airtels_appellate_authority/",
+    "source": "Reddit r/India",
+    "source_type": "news",
+    "credibility_score": 0.7,
+    "published_at": "2026-01-20T08:44:35+00:00",
+    "chunk_index": 0,
+    "total_chunks": 2,
+    "metadata": {
+      "word_count": 500,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.337153"
+    }
+  },
+  {
+    "id": "3e3914f01727579d4b04a9328c08331a_1",
+    "title": "I looked at Airtel’s Appellate Authority statistics, and the numbers surprised me",
+    "text": "Self Service Portal. Although, responses are mostly copy-paste here as well. They close complaint with every reply - its like you complain, they reply, closed. Again complain, they reply, closed. Literally shutting door on our face every time. GST Self Service Portal The way companies and even government offices are shutting down complaints these days with standard replies or increasingly with AI-generated responses, it sometimes feels like the future has arrived in the worst possible way. At this point, I genuinely feel like becoming the next Food Pharmer - Label Padega India \"Complaint Karega India.\" And then, it hits me - kis kis ke against complaint karu? If you have found any advance hacks, or any other useful portal, please share it here for public good. submitted by /u/mr_mindboggler [link] [comments]",
+    "url": "https://www.reddit.com/r/india/comments/1qhvv6s/i_looked_at_airtels_appellate_authority/",
+    "source": "Reddit r/India",
+    "source_type": "news",
+    "credibility_score": 0.7,
+    "published_at": "2026-01-20T08:44:35+00:00",
+    "chunk_index": 1,
+    "total_chunks": 2,
+    "metadata": {
+      "word_count": 131,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-21T11:19:14.337153"
+    }
+  }
+]

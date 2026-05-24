@@ -1,0 +1,45 @@
+[
+  {
+    "module_outputs": {
+      "ml": {
+        "verdict": "FALSE",
+        "confidence": 0.85,
+        "score": 0.85,
+        "features": [
+          "sensational_language",
+          "clickbait_pattern"
+        ]
+      },
+      "groq": {
+        "verdict": "Likely False",
+        "confidence": 80,
+        "consistency_score": 0.9,
+        "method": "chain_of_thought",
+        "key_points": [
+          "No credible sources",
+          "Sensational wording"
+        ]
+      },
+      "rag": {
+        "count": 2,
+        "strength": 0.7,
+        "top_sources": [
+          "altnews.in",
+          "factly.in"
+        ]
+      },
+      "heuristics": {
+        "is_suspicious": true,
+        "suspicion_score": 0.3,
+        "clickbait_score": 0.2,
+        "sensational_score": 0.1
+      },
+      "metadata": {
+        "title": "BREAKING: SHOCKING discovery will CHANGE everything!"
+      }
+    },
+    "true_label": "FALSE",
+    "source": "test_case",
+    "timestamp": "2026-01-11T20:10:16.356343"
+  }
+]

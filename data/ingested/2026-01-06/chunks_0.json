@@ -1,0 +1,920 @@
+[
+  {
+    "id": "7b3036a84c48702462110e4ded4f78f8_0",
+    "title": "US flu virus cases rise, CDC officials warn of severe season",
+    "text": "NEW YORK (AP) U.S. flu infections surged over the holidays, and health officials are calling it a severe season that is likely to get worse. New government data posted Monday for flu activity throug… [+4718 chars]",
+    "url": "https://apnews.com/article/us-flu-cases-cdc-subclade-k-29cc5a68eb100585c8e0dbd2ec47b3eb",
+    "source": "Associated Press",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-05T17:07:54Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 36,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-06T22:45:51.814564"
+    }
+  },
+  {
+    "id": "f787e2c644d2a71e31e26c1d15389b2f_0",
+    "title": "Which countries could be in Trump's sights next?",
+    "text": "Just hours after the operation in Venezuela, Trump warned Colombian President Gustavo Petro to \"watch his ass\". Venezuela's neighbour to the west, Colombia is home to substantial oil reserves and i… [+948 chars]",
+    "url": "https://www.bbc.co.uk/news/articles/cd0ye72r4vpo",
+    "source": "BBC News",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-05T17:07:51Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 33,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-06T22:45:51.814564"
+    }
+  },
+  {
+    "id": "abfba99125ccc71a477ab1beeaff5758_0",
+    "title": "05/01/2026 17:01 GMT",
+    "text": "The latest five minute news bulletin from BBC World Service.",
+    "url": "https://www.bbc.co.uk/programmes/w172zwx1zl02f1n",
+    "source": "BBC News",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-05T17:06:00Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 10,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-06T22:45:51.814564"
+    }
+  },
+  {
+    "id": "4fcfd287088b8a45ff6658e344651b7c_0",
+    "title": "Scotcast: What we’ll be talking about in 2026",
+    "text": "Available for over a year If youre interested in this episode, you may also like Are Starmers Scottish MPs sick of him? https://www.bbc.co.uk/sounds/play/m002mz40 Party leaders including John Swin… [+507 chars]",
+    "url": "https://www.bbc.co.uk/sounds/play/m002pdt5",
+    "source": "BBC News",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-05T17:00:00Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 30,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-06T22:45:51.814564"
+    }
+  },
+  {
+    "id": "71c65af653570367d2b5039448256c9a_0",
+    "title": "EPA says it will propose drinking water limit for chemical in explosives",
+    "text": "WASHINGTON (AP) The Environmental Protection Agency on Monday said it would propose a drinking water limit for perchlorate, a harmful chemical in rockets and other explosives, but also said doing so … [+4661 chars]",
+    "url": "https://apnews.com/article/epa-perchlorate-drinking-water-safety-limit-explosives-7d56b91dae421d2d8902c67e7f758700",
+    "source": "Associated Press",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-05T16:35:31Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 34,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-06T22:45:51.814564"
+    }
+  },
+  {
+    "id": "e6360a5e16a33177ce0405a790b8c0d1_0",
+    "title": "Your kids are spending so much more time on their phones at school than you think | CNN",
+    "text": "Kara Alaimo is a professor of communication at Fairleigh Dickinson University and teaches parents, students and teachers how to manage screen time. Her book Over the Influence: Why Social Media Is To… [+5549 chars]",
+    "url": "https://www.cnn.com/2026/01/05/health/kids-phone-use-schools-wellness",
+    "source": "CNN",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-05T16:33:40Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 34,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-06T22:45:51.814564"
+    }
+  },
+  {
+    "id": "9221591be6cbbfba8b1db53afe44c208_0",
+    "title": "Divided GOP returns to Washington this week for key vote on health care | CNN Politics",
+    "text": "Congress was already set to return this week to a slew of bitter policy fights and the threat of another government shutdown at the end of the month. Now, lawmakers must confront enormous questions … [+7081 chars]",
+    "url": "https://www.cnn.com/2026/01/05/politics/congress-aca-subsidies-vote-shutdown-ukraine",
+    "source": "CNN",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-05T16:22:47Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 37,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-06T22:45:51.814564"
+    }
+  },
+  {
+    "id": "ef33a42362a26c0673ac102413fe0591_0",
+    "title": "Trump warns new Venezuelan leader as Maduro set to appear in court",
+    "text": "The Venezuelan President Nicolas Maduro and his wife are being transferred to a court in New York to face drugs charges -- two days after they were seized by US troops. Meanwhile in Caracas, Delcy Ro… [+534 chars]",
+    "url": "https://www.bbc.co.uk/programmes/w172zssj5hj66cw",
+    "source": "BBC News",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-05T16:14:00Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 38,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-06T22:45:51.814564"
+    }
+  },
+  {
+    "id": "0cc750cc46d92bd7c96bcc34819956b8_0",
+    "title": "05/01/2026 16:01 GMT",
+    "text": "The latest five minute news bulletin from BBC World Service.",
+    "url": "https://www.bbc.co.uk/programmes/w172zwx1zl0299j",
+    "source": "BBC News",
+    "source_type": "news",
+    "credibility_score": 0.95,
+    "published_at": "2026-01-05T16:06:00Z",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 10,
+      "category": "ground_truth",
+      "fetch_timestamp": "2026-01-06T22:45:51.814564"
+    }
+  },
+  {
+    "id": "9d4bbba2f87dfe6068ae35563f0dcce3_0",
+    "title": "The painful questions for Nato and the EU as Trump threatens Greenland",
+    "text": "Were Trump to make good on his ambition to bring Greenland under US control, would it mark not just an existential threat to Nato but also a major crisis for the EU?",
+    "url": "https://www.bbc.com/news/articles/cpwn2wjzwndo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Tue, 06 Jan 2026 16:25:01 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 32,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "4e480adc57be6bcce7cff2601d19619a_0",
+    "title": "Lego unveils tech-filled Smart Bricks - to play experts' dismay",
+    "text": "Lego says its new tech-enabled products are its \"most revolutionary innovation\" since it launched its mini-figurines in 1978.",
+    "url": "https://www.bbc.com/news/articles/crmlnmnwzk2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Tue, 06 Jan 2026 16:20:15 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 18,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "01e4f958c660b42ac212f3394c7025ad_0",
+    "title": "Trump supporters across US react to Venezuela operation",
+    "text": "Trump supporters react after US forces seized Venezuela’s Nicolas Maduro with some welcoming the move and others expressing caution about what it means going forward.",
+    "url": "https://www.bbc.com/news/videos/c4gv7q1yl3yo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Tue, 06 Jan 2026 15:29:28 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 25,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "cd35e8b0a26c0a5178d5c6d3f8c67e89_0",
+    "title": "Scottish justice secretary found to have breached ministerial code",
+    "text": "Angela Constance was given a written reprimand following a row over her comments about grooming gangs expert.",
+    "url": "https://www.bbc.com/news/articles/c8rm5l3y3m6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "source_type": "news",
+    "credibility_score": 0.97,
+    "published_at": "Tue, 06 Jan 2026 16:16:05 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 17,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "eab1077ea7f293f7ea1ae7b4e2330e29_0",
+    "title": "Rethinking India’s skilling outcomes | Explained",
+    "text": "What prevents skilling from becoming a first-choice pathway for youth? Why has formal vocational training reached only a small share of the workforce? What limits industry participation in public skilling programmes? Why do Sector Skill Councils lack credibility with employers?",
+    "url": "https://www.thehindu.com/news/national/rethinking-indias-skilling-outcomes-explained/article70477856.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Tue, 06 Jan 2026 22:37:02 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 40,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "f8d70c8ceb15fe0295de463def97f6bc_0",
+    "title": "Demand to ban non-Hindus from Ardh Kumbh Mela gains momentum",
+    "text": "A day after the Shri Ganga Sabha, religious leader Sadhvi Prachi also made a similar demand on Tuesday.",
+    "url": "https://www.thehindu.com/news/national/demand-to-ban-non-hindus-fromardhkumbh-mela-gains-momentum/article70479382.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Tue, 06 Jan 2026 22:28:55 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 18,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "03d7c075e4e1c42c0992db4dcc9d705e_0",
+    "title": "Madras High Court Chief Justice keeps mandatory e-filing requirement in abeyance",
+    "text": "The move comes following difficulties expressed by lawyers practising in the district judiciary in Tamil Nadu and Puducherry.",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-chief-justice-keeps-mandatory-e-filing-requirement-in-abeyance/article70479245.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Tue, 06 Jan 2026 22:20:22 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 18,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "24229dfe1af7652845bd76e61b1b6262_0",
+    "title": "BJP, Congress brace for showdown in Punjab over new rural jobs scheme",
+    "text": "While the BJP will kick off a campaign exposing ‘misleading propaganda’ and highlighting the benefits of the new Act, the Congress will take to the streets to ‘save MGNREGA’",
+    "url": "https://www.thehindu.com/news/national/punjab/bjp-congress-brace-for-showdown-in-punjab-over-new-rural-jobs-scheme/article70478252.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Tue, 06 Jan 2026 22:18:34 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 29,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "75f49be2adf390f3c9be98ef553c8b0f_0",
+    "title": "Indian farmers fear a flood of cheap New Zealand apples if duty cuts take effect",
+    "text": "Traders fear the agreement could hit apples stored for the off-season trade hard; there are presently 397.08 lakh metric tonnes of apples in 92 cold storages across Kashmir",
+    "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/indian-farmers-fear-a-flood-of-cheap-new-zealand-apples-if-duty-cuts-take-effect/article70478690.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Tue, 06 Jan 2026 22:17:12 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 28,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "80b37e80cb51aedea8c716499cf356a6_0",
+    "title": "Rising attacks on Hindus in Bangladesh deeply worrying: Assam CM",
+    "text": "Himanta Biswa Sarma says, the worsening situation in Bangladesh and evidence of growing jihadist activities in Assam over the last 10 years points to a security threat",
+    "url": "https://www.thehindu.com/news/national/assam/rising-attacks-on-hindus-in-bangladesh-deeply-worrying-assam-cm/article70478822.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Tue, 06 Jan 2026 21:56:26 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 27,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "c7c11ba0e9eab00fc6a853894925071c_0",
+    "title": "Sonia Gandhi admitted to Delhi's Ganga Ram Hospital; condition stable",
+    "text": "According to sources, Ms. Gandhi’s condition is stable; hospital sources say she is suffering from chronic cough, likely aggravated due to pollution in Delhi",
+    "url": "https://www.thehindu.com/news/national/sonia-gandhi-admitted-to-delhis-ganga-ram-hospital-condition-stable/article70478824.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Tue, 06 Jan 2026 21:49:55 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 24,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "c26239c01b03ef910b526e33740d142e_0",
+    "title": "VTU to act on private companies demanding money from students instead of providing paid-internships",
+    "text": "Students have complained that some companies are luring them by promising to provide internship certificates without having to work if they pay",
+    "url": "https://www.thehindu.com/news/national/karnataka/vtu-to-act-on-private-companies-demanding-money-from-students-instead-of-providing-paid-internships/article70473557.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Tue, 06 Jan 2026 21:48:23 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 22,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "aee6cb651ad39acee18ff71a8f9652f9_0",
+    "title": "Frequent parole to Gurmeet Singh is ‘very disappointing’, says son of slain journalist; seeks court intervention",
+    "text": "The Dera Sacha Sauda chief serving a 20-year jail term for raping two of his disciples, had walked out of Sunaria jail in Rohtak on Monday after he was granted a 40-day parole — the 15th time since his conviction in 2017",
+    "url": "https://www.thehindu.com/news/national/frequent-parole-to-gurmeet-singh-is-very-disappointing-says-son-of-slain-journalist-seeks-court-intervention/article70478986.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Tue, 06 Jan 2026 21:39:08 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 42,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "53cfccdc3b1f57e7e2caae995dcf287b_0",
+    "title": "T.N. govt. notifies SOP for large public gatherings",
+    "text": "The SOP will apply to all public meetings, processions, road shows, demonstrations, protests, cultural and religious events and any other form of public gathering in Tamil Nadu where the anticipated number of participants exceeds 5,000",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-notifies-sop-for-large-public-gatherings/article70479181.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Tue, 06 Jan 2026 21:38:50 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 35,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "16aea92636419b7bfb6100bd2d75b607_0",
+    "title": "For civic polls, Congress-led Mumbai Vikas Aghadi promises to stop privatisation of hospitals",
+    "text": "In its manifesto, the Aghadi — comprising the Congress, Vanchit Bahujan Aghadi, Rashtriya Samaj Party, and Republican Party of India (Gavai) — promises AI-integrated, world-class education, and improved parking services",
+    "url": "https://www.thehindu.com/news/cities/mumbai/for-civic-polls-congress-led-mumbai-vikas-aghadi-promises-to-stop-privatisation-of-hospitals/article70478936.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Tue, 06 Jan 2026 21:37:45 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 30,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "bc56f03062a2876bdd00e7c318130da5_0",
+    "title": "NC leaders oppose separate Statehood for Jammu, push for ‘reunification of Ladakh’",
+    "text": "The government would ultimately have to move towards reunification, maintaining that the idea of a divided Jammu and Kashmir is unsustainable, NC Minister Javed Rana says",
+    "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/nc-leaders-oppose-separate-statehood-for-jammu-push-for-reunification-of-ladakh/article70478910.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Tue, 06 Jan 2026 21:35:41 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 26,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "fb49d17b4af4652c7556ecb5b7c33cb1_0",
+    "title": "NTR laid strong foundation for Rayalaseema irrigation projects, says Minister Ramanaidu",
+    "text": "Focused attention by the present coalition government has improved water management, with reservoirs and tanks across the region showing healthy storage levels, asserts the Water Resources Minister",
+    "url": "https://www.thehindu.com/news/national/andhra-pradesh/ntr-laid-strong-foundation-for-rayalaseema-irrigation-projects-says-minister-ramanaidu/article70478497.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Tue, 06 Jan 2026 21:31:31 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 27,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "2bf19734b2f96f592ccc0b13c21ce7f8_0",
+    "title": "Naukuchiatal: A nine-cornered escape into the Kumaon Hills",
+    "text": "After months of Delhi’s acrid haze, this lesser-known Uttarakhand lake town offers a quick getaway to clear waters, deep forests, and the soft, uncanny calm that once pulled Dale Cooper into ‘Twin Peaks’",
+    "url": "https://www.thehindu.com/life-and-style/travel/naukuchiatal-a-nine-cornered-escape-into-the-kumaon-hills/article70325635.ece",
+    "source": "The Hindu",
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "published_at": "Tue, 06 Jan 2026 21:11:01 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 33,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "f58f57312cf5973594a4e626a558f064_0",
+    "title": "\"High Command Will Decide Everything\": Siddaramaiah On Chief Minister Row",
+    "text": "Karnataka Chief Minister Siddaramaiah exuded confidence in the Congress high command amid the speculations about a change in the state's Chief Minister, after the Congress government reached the halfway mark of its five-year term on November 20",
+    "url": "https://www.ndtv.com/india-news/high-command-will-decide-everything-siddaramaiah-on-chief-minister-row-10400227#publisher=newsstand",
+    "source": "NDTV",
+    "source_type": "news",
+    "credibility_score": 0.9,
+    "published_at": "Tue, 06 Jan 2026 21:15:12 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 37,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "a45ccd52926df641717e1f513a595917_0",
+    "title": "US President Donald Trump says Republicans must win 2026 midterms or else he'll get impeached by Democrats",
+    "text": "US President Donald Trump says Republicans must win midterms or else hell get impeached by Democrats",
+    "url": "https://www.indiatoday.in/world/us-news/story/us-president-donald-trump-says-republicans-must-win-2026-midterms-or-else-hell-get-impeached-by-democrats-2847745-2026-01-06?utm_source=rss",
+    "source": "India Today",
+    "source_type": "news",
+    "credibility_score": 0.88,
+    "published_at": "Tue, 06 Jan 2026 22:42:31 +0530",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 16,
+      "category": "news_rss",
+      "fetch_timestamp": "2026-01-06T22:46:26.103371"
+    }
+  },
+  {
+    "id": "8aee024a4b5c361292ffcea8246ac0df_0",
+    "title": "'Will Trump kidnap our PM?' Prithviraj Chavan's bizarre remark amid Venezuela crisis; BJP terms it 'new l - Times of India",
+    "text": "'Will Trump kidnap our PM?' Prithviraj Chavan's bizarre remark amid Venezuela crisis; BJP terms it 'new l Times of India \"Will Trump Kidnap Our PM Like Venezuela?\" Congress Leader's Shocker NDTV ‘Can happen to India’: Chavan slams Centre for not taking stance on Venezuela; claims govt ‘scared of Americans’ Times of India Will Trump kidnap Modi: Chavan says India’s silence on Venezuela raises serious concerns Telegraph India News18 Evening Digest: Congress Leader Makes Bizarre Venezuela Remark, 2.89 Crore Voters Removed From UP's Draft Voter List & Other Top Stories | India News News18",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObF9MT1hyYTVxcVM0OG5ad2tnOGdIUXRnZEU0YVFmSFpfdzl3TTFuQ2lmR2djZUdueGVYSTJsbVYwWGVYMU9ra1Q1NlN2RkZodTZiVnBYRWZyVjQ5S0htM21CNW16MXlwWDZMbHpjZ3ZZQVN1aU1HbDZMNFdOZHplZUk0YkJ2VEFxU0ZwcGU3ZDAxS1hlMVZ3bTRqcVE4alI4cTNMUTFYYkllTXBIVV8wQkhyOGY3cXBMQ3k4aGVqdjdIam1YanNXYUgzSlZWaVdPOXBac21YMUl6U0pDLTB4RjctWkRmSEEtM0E?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 10:29:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 93,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.712910"
+    }
+  },
+  {
+    "id": "d439dd04f103ecd0d08647014c96dc8c_0",
+    "title": "UN chief deeply concerned over ‘possible intensification of instability’ in Venezuela - UN News",
+    "text": "UN chief deeply concerned over ‘possible intensification of instability’ in Venezuela UN News Trump calls Venezuela strikes ‘amazing’ and teases meeting with oil executives after ousting Maduro – live The Guardian US sharply criticised by foes and friends over Maduro seizure BBC U.S. allies, adversaries use UN meeting to blast Venezuela intervention as America defends action The Hindu What actually is the “Donroe Doctrine”? Vox",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Qa1pkcmIxNXpjb2NXc194a0toaENwbWE1bU9WSmt3ZmFrTXlaWUhDeDB0Z3lNZFlPd01rb3NWbDRXSlk1Sll5UFpnV3ZMajhISU9wY29TWQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Mon, 05 Jan 2026 16:43:08 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 65,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.712910"
+    }
+  },
+  {
+    "id": "7da9bcd1d2803d441a03f3c46f765953_0",
+    "title": "Travel Advisory for Iran - Ministry of External Affairs",
+    "text": "Travel Advisory for Iran Ministry of External Affairs India urges citizens to avoid non-essential travel to Iran The Hindu \"Exercise Due Caution\": Foreign Ministry's Advisory For Indians In Iran NDTV India advises nationals to avoid Iran travel as protests spread across provinces Telegraph India Indian Medical Students Seek Urgent Safety Intervention in Iran Amid Protests Medical Dialogues",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGFMQW5TRnVzX0tEVUFmWGNNcmg0OWZHSXlSWk9GRlNPWWhpdi1RYnhUZm9QdVdJQnNXd0dfMEdGZlRIdjBCN0JTd0h1eXBtc0dTT1AyWjY5SS13ekVNQk14NlN2a0EzTlFiWk9uczl2RVBJWUEzNkp6OV9iemtBREJR?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Mon, 05 Jan 2026 14:07:10 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 57,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.712910"
+    }
+  },
+  {
+    "id": "34b80a8d604539cfa5f8497e30063c23_0",
+    "title": "Madras High Court upholds single-judge directive to light Karthigai lamp atop Thiruparankundram hill; slams State - Bar and Bench",
+    "text": "Madras High Court upholds single-judge directive to light Karthigai lamp atop Thiruparankundram hill; slams State Bar and Bench Thirupparankundram row: T.N. government to appeal in Supreme Court against Madras HC order, says Minister Regupathy The Hindu Judicial overreach and Sangh mobilisation bring Ayodhya to Tamil Nadu The Caravan Why Madras HC has allowed Karthigai Deepam at Thiruparankundram ‘deepathoon’ The News Minute TN Minister Regupathy Sparks Row Over Graveyard Lamp Remark Deccan Herald",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORkRWQTB2YTBuZmEyb1lFV2VvcXRwVk1Dd0wxdjl6NVp0UGJLb3dFajJ5aGNEdXZYRGU2NWRHWHp2Si02eEQ4aTV1VmFUcUswOVV0OUxjTWNORndpVUEyeFNIV1NoMXB2bGJ0VjQ3T2p6V0xIQjBfRGtfV19scVRIZmN4SEN1VkEzT0VGM0t6aVZTSW4zNU1wYnE4ZnNGVHpuTzQ5V1Y0YmFRa0J5M0d2b29vZHVxMGFmeDJ3cV9FZlNmd2hfLV8zR3hUS3VLXzZGZ1ExWVVoZFUtRHdL0gHqAUFVX3lxTE5hVmc1Mm9oeWZFSF80U25pNWVRSUVMU3h5Z3hDZkFiVkhmZHZNZUZZRW51ZjI5YzZCT2NCanFPZ0F5VG1JZ0dmUEJPR1lfaGVVX2owSUt3VDJpMk1LQkpncXNCcVBnazNtcEJpeEY3cVR1MGpJbXZtSThlanN4bGdUY1FXZ2x0OGdXX0dRRkZkMFdtdTNUa0ZVNkRBOXhXQllXUjA4bExYeG9UZ1U0SWljc09TTTl6dFN4WGQ0OWx0V1ZJTjR3X2tabEtJNVJHVzc5RGw3dS1XdnNBTnBSUlN4VDd6Y1l4QjZoQQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 05:15:51 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 72,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.712910"
+    }
+  },
+  {
+    "id": "23309bf1b23872a31ad31b1d8d294c2c_0",
+    "title": "Indore water contamination: 38 new diarrhoea cases detected, 110 in hospital; death toll 7 - The Hindu",
+    "text": "Indore water contamination: 38 new diarrhoea cases detected, 110 in hospital; death toll 7 The Hindu Indore: Families grieve contaminated tap water deaths in India city BBC 'Image Damaged': Court's Criminal Liability Warning Over Indore Water Deaths NDTV Happy New Year Jal Jeevan Mission India TheWire.in Why Indore’s water disaster was not an accident Times of India",
+    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQa0hWLTI2M280ZWVZSUFoeUJLLThpUTZjaHo2a254YkM1cW0zZFRlamR6NkRhUVlZQUVTUnpINDFpdnBKb0pqUG9qNmc1YlI1MlhKX2daZHpMNkZBeTdiTHZ4dnU1ckk5LV9OX1QzbHpUR0xnRmlxcTJCWU4wblVPOW1rajZraW52eklJdnRZODRUSU5DNEp2R2JOSVlzS2xQc1dndEtqTkt6ZFhoZUhYbkp4Q0V3TmExY2FRSW1rbWxMUnEzQU1WSFVPNWhYZnVKTGtHTUM2VUJsMjdoM2I1NzFNd01tNXVWUVJPZTU2eGxqRWVwYS04Q2l0ODVYcDJoOUlpU3FQS1ZmRjTSAZICQVVfeXFMT0NVQkVYOXVIakZxSkp3YlM3alJHbEpiWFVBNXRCQ01IX01EY0RLMXdQc2lwU0o0SUs5dWRCd09VTkpveTdvNFBIYVJiTE9jbVl6VURYWEVhd0Y1UHJEQXlwTURGZHJleFJxZWpldm8xZVlSVXFfa1VpTEhUamZFeDFseDhPb2tGRTFRdnYzaDctemkzMWZwelZIUWl2eDBkNWhqNEVWV2JHTXE4NjBUUW5HLW9HN1VJWW9SbGtFdUZQVDRVNjhEZ0tucUstVjJwcFRpODZFbXM0clpRWUxJMVRjbzVlZlhuam5qUTVac053UjNPcWpERFNUWW1fd001LXJUR3hGNTRIYmc4NUQ0emhMUQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 01:39:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 57,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.712910"
+    }
+  },
+  {
+    "id": "1b509708326ff35b6d5f3883fea6da0e_0",
+    "title": "Amartya Sen Sent SIR Hearing Notice, Claims Trinamool. Poll Official Reacts - NDTV",
+    "text": "Amartya Sen Sent SIR Hearing Notice, Claims Trinamool. Poll Official Reacts NDTV TMC MP Derek O Brien Moves Supreme Court For Extension Of West Bengal SIR Deadline; Alleges Procedural... Live Law ECI illegally using mobile apps developed by BJP’s IT cell to conduct SIR, alleges Mamata The Hindu 'Drama Won't Work': BJP Slams Mamata Banerjee's Decision To Move SC Against SIR Times of India 'I will go as a common person': Mamata Banerjee to move Supreme Court against EC on SIR Telegraph India",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZEF6XzI3ZkpYQVdWWUFCdWRyNjFORUpFeVVwMTJMbC1zOGZRY1Jla2JRQ2UzU3FyRDcwWnQ1d0JoRlA2aFBJeXV6enV0dnNoZGJ0c28yRUJaZlZZMUV5SVozazVNNW1McDM5ZDNYS0wyZXFkd0lvTGtXck9XekhOM0VpMHB5Q1pyd0xqMVNnU3NqaUVzYUJadU5kTkZVNzVEZzhYZXZrOVRvMi0yNWpF?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 15:02:45 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 83,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "374f533553494e45d4f2c716f866e87a_0",
+    "title": "ONGC reports blowout at gas well in Konaseema; no casualties - The Hindu",
+    "text": "ONGC reports blowout at gas well in Konaseema; no casualties The Hindu People from three villages evacuated, safety experts from ONGC's Indian experts to join well capping in Konaseema The Hindu Blowout continues at ONGC well in Andhra Pradesh The News Minute ONGC shares trade in green despite fall in Nifty Oil & Gas; all you need to know Upstox ONGC well fire in Andhra Pradesh: Expert teams from Delhi, Mumbai to arrive in Konaseema to douse blaze; flames shoot up nearly 20 metres Times of India",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQmRKUFVoVEQzemNKWDFaTUl4ZG1pVGJEM1JMZS01RV82MmhQdzFiRWhxSDBoZzg3bFhRY3plRzRMQTZHOHl6UVh2RkRMNDhKQmZJNmYtYUYyem84QzdmUmo2ZXNERUUxVW1fV1JTTzFTdHBLYjE1MjZtZEUxYUJKaFN1V2l4MGZEcW81TVNoQjZXbFR6aEpDN1VqVTU5MkRJZE0xRXF1bUZ1M2JzMDRGTjhVb0FfUWh4RjR4Zk9rUEttYkhQdWRTbm4zMDlCUdIB1AFBVV95cUxNUmdxaGtfWHlZaFpjb3hWdTU5aWc1VWFZWEE5dnFSUWlYNHI0dWpVNXhxT3NuUXJJNW9hb01pc19jOEZrT3JORDJpemNaLTl6SGE5dE9rVm1KUlJTSXlDX2ZMSmJaaTdEMU9CWTh5bFpMdVB2SzVoQjdBeWxtbWRnRlNMRFJQZDhubi1xTlZlYWVIM2Z3Mm9Ga1BBWHhGamlPMlVscVg0Q0dUQkZ4Sl93WGNOeWVYaDdLY2YtNWcwOHBhRW5seEMwa1Y2MVJJa3dNQjJUXw?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Mon, 05 Jan 2026 13:57:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 87,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "9e48ad217b073930f851dd0fed58e125_0",
+    "title": "‘I was kidnapped’: Venezuelan President Nicolás Maduro pleads not guilty in US court - WION",
+    "text": "‘I was kidnapped’: Venezuelan President Nicolás Maduro pleads not guilty in US court WION What is Maduro charged with and what is the evidence? BBC Who Is Alvin Hellerstein, 92-Year-Old Judge Hearing Maduro's Case In New York NDTV Machado welcomes ‘huge step for humanity’ – as it happened The Guardian Captured Nicolas Maduro limp-walks to court in New York Deccan Herald",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV0JpT2s1OFl4REJSM2Z4XzdKMGtmTmNrTmtRdXBXdjJ0VjZQQnh2RVJZRWs3UTBBY2t2eXhOQmVOS18wTzByY2tWZzRIaGlXaEtOcjAtRGcycWt1VFhvZWROOXd0TTBoa3pBeUNZLWVURnpKTm5CU3B0SFpETm1sek5yQjZDanJGendLOFJZZk91eUlEVWZJTUctQmprRC15N2J0cnpUUUxmVTMyOFV6VVlwRWtvMWhydnRpa1BDLUxwVEQwWmc?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Mon, 05 Jan 2026 18:18:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 61,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "33422a819e3ccf6b720b401ba796cc57_0",
+    "title": "\"It's Not Regime Change, It's Regime Roulette\": Ian Bremmer On US' Venezuela Op - NDTV",
+    "text": "\"It's Not Regime Change, It's Regime Roulette\": Ian Bremmer On US' Venezuela Op NDTV Trump unpopular, unlike Modi: Ian Bremmer says US President’s actions can be undone India Today Venezuela op short-term win for Trump, will hurt US in long run: Ian Bremmer India Today Ian Bremmer To India Today: US Capture Of Maduro Marks Shift To 'Law Of The Jungle' India Today Dr Ian Bremmer on Donald Trump’s Venezuela Policy: ‘I call it regime roulette’ India Today",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3hCVkZtTTBfdWFsbE9tVlhiMEEwSTFVMUpLYWEwMnpMQ2p2SVBmT2dQaDRoUVZoZDZ0NGFscWhmek9zSk9iUlQ3Wm1YMWVoNWh0T0Z1dXlaZy0wYVVlcERERFdzclhkbXZPa1pacDVjTjRLbVpOOEQwYnRQbVlwbmE0Q2NPazk5VUpPUTNWQ3dxX3owZUhucmIwTmE1ekJtS0JGSF9ucXliNmRPREVWSTRoZw?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 15:47:26 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 78,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "cfeeec8a4ee8aa369814830d79a32479_0",
+    "title": "Ceasefire violation: Cambodia’s 'operational error' breaks 10-day truce; 1 Thai soldier wounded in border - Times of India",
+    "text": "Ceasefire violation: Cambodia’s 'operational error' breaks 10-day truce; 1 Thai soldier wounded in border Times of India Thailand Says Truce Violated, Cambodia Blames Garbage Explosion NDTV Thai army says Cambodia claims new border strike was accident amid truce Al Jazeera CHRC: Thailand continues to illegally carry out military attacks, aggressively demolish civilian homes despite ceasefire agreement Khmer Times Cambodia re-proposes to Thailand to convene meeting on border demarcation Xinhua",
+    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQR0xUUmlCdUU3blh2NVdmVExPbUxuT1k5MHJoQWdBNktHVTM2Uy1mS05YbExaWnZjMkpGaHBpMkZsZVlESkxid19OTVhwcXZ4cFd3anFnVXVmUS02NlpDWElRTXo2RDlMVFBENDE4aW5Mek5xOEc2S1J1NHZsZ09oQm4tanVpSXFEaHhRcDJkdGJyckN3RFpBVWREdktJWUxUd2Njb25xdEVtMFRxTW9PdjRfMDFfODFKR3V5SkdKeTJGS1FLODVpQTYzdnpQWW1SV2owbGd0RFJUNTVyeU9HR1pUNHdhVHNKY1BJX01XdnM3UUk5TkRBYVVvWmFxX3Z0ZF82YXhqSDRxSWhaUEE3c0xkTnBiOGfSAZwCQVVfeXFMUHBlU1Jvd1pJRlFfem81X2VDSHBIaGR4MXd6Y1RXZ3VkSk9hbzJLZjNROFFfM0ZCSlZQLUZXR3pTSVhDb0UyYVFqdmVPSjhBSUZ3MTBIM29vTWNEYzJaUTJSUlRpMTcyeW1zRF9Ec0hWdkZFNlpOekRSZWFoUlZTS2Y4d0VQWG0yRWxsb0JYdm91ZFkwWUxhUUVpOWpyVWtXbXAzNkpBQnBzbjFMQ2RKazNPcmc3NXdiLWJTZURPS3NLc1huWlg1UVFlREZtcU9WZ3dCR0ZJNUJFUjZtRVBiTHNNTWs5dzM4bWh0eGJ1V3JnR1JQNVc2RDh6WFNGdGVhYzRIbnJaMkI0cDZVTHJsWXF6cW9zaVJ4R2ZEM28?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 04:00:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 69,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "02ae24c1dc77a7cc2a5151dd480170b0_0",
+    "title": "'A perfect blueprint': How Trump’s Maduro gambit rewrites Taiwan playbook - Times of India",
+    "text": "'A perfect blueprint': How Trump’s Maduro gambit rewrites Taiwan playbook Times of India Can't Accept Countries Acting As 'World Judge': China As US Captures Maduro NDTV U.S.-Venezuela tensions: China says U.S. should immediately release Venezuela’s Maduro The Hindu Chinese FM responds to whether China recognizes Venezuelan interim government led by Rodriguez Global Times 'Unilateral, bullying actions': China President Xi Jinping's strong remarks amid US Venezuela tensions Hindustan Times",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmpkSmlQUlVqakR5c1VRZEZuVGNKRkstdmN6cWM1RW1qT3MzXzQyNURReEhuYU9QR2MzRmtZYi11S0NVci0zc1FBSUUtc2lqNTZEUWdERXVLWlJYV05aNHViamExRWw5VW9aNElwZnBkQURDamRyLVJ4akpPYTgtYjE1bkpDRHZEOWdWNFRKdDFRMTZGRVNySFdpZS04cGpYVHRITjhOcVRBZlZlQXZuTWRPTE1GVUVrYzNIMkdlOG13N0plRF8xVnpELWM1Mld3OW5TaG5GcUlfMHNITnc?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Mon, 05 Jan 2026 13:59:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 68,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "a37d4dabaef9a440f5f3bae688995a97_0",
+    "title": "SENSEX slips 418 pts, NIFTY50 at 26,167 in noon deals; RIL, Trent, Dabur among buzzing stocks - Upstox",
+    "text": "SENSEX slips 418 pts, NIFTY50 at 26,167 in noon deals; RIL, Trent, Dabur among buzzing stocks Upstox Stock markets fall for second day as selling in Reliance Industries, HDFC Bank dents sentiment The Hindu Market Wrap, Jan 5: NIFTY50 ends below 26,300, SENSEX falls 322 pts dragged by IT stocks; 129 stocks touch 52-week high, HDFC Bank top loser Upstox Sensex down 400 pts, Nifty below 26,200: Geopolitical tensions, 4 other key factors behind market decline Moneycontrol India shares lower at close of trade; Nifty 50 down 0.27% Investing.com India",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMkdDdzFzOFlLcnJqckdyR1pOdVNNamxScUR3UXlRY2szTjBYa0gyMUpMSUFQSks5YmROZzA5cENhWUczaW5OR0tuWWROdkcyeC1wOUZPZkZKQUpVaWVRLThXZmNhaUdzSGRtaF9kd3JzN0duN0N1S1R2MVBrc1lySXRpTkxmMTlHQUhjbkxlWnVTZ1hBbTlrdlhObmlLUUg2dFl2ZkkyYXFnaktHRW93aXl1d0RFNjAyUzMwNk5BNFB2RkVBNnJRUW5MRDYtUnU0REJQSlhmZGVma3pTVlRjbWFhUQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 07:11:40 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 90,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "ee0433c53009dbad9a11182cabe1baa6_0",
+    "title": "New Mahindra XUV 7XO: LAUNCHED At Rs 13.66 Lakh; Bookings And Deliveries Details, Variants, Features And More! - CarDekho",
+    "text": "New Mahindra XUV 7XO: LAUNCHED At Rs 13.66 Lakh; Bookings And Deliveries Details, Variants, Features And More! CarDekho Check Out Mahindra XUV 7XO’s 11 Colour Options In Our Image Gallery CarDekho Mahindra introduces XUV 3XO electric starting ₹ 13.89 lakh The Hindu 8 features Mahindra XUV 7XO adds over the XUV700 Autocar India M&M Clocks ₹50,000 Crore in Premium SUVs as XUV 7XO Debuts Autocar Professional",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWXd2bnhxZkRHbUhwaTFMTW5SYXJsS0o0WVlhU29TMGV0ak51dTdOdGZ4eEx6ZXZmeXlCZDRqR1RlQUU3aGFZUzNuWmNFbmdoSHhPREhZei1JWGJzWHNQSWliRzF5RFVpclktbWoxZ3VqdzFWa2NBdzBqRFo5QWFOWnJmNTRuek9VVlQ4TUVIN2YyNDFUZTBfb0F0cHlWcjFlYWVPRUlIMW14dTJOZWs1VVU5X0JxbDFjbE0zSFE0cUQ5WUlGcjM3dldaTEVWaHZpQ2dqd2NrcjZWdlF0dDZwSU1ISUZ4V0NVTlHSAfIBQVVfeXFMUEQzVUpVQmUxZmRhcjdJSUUtYk5Qd1RhOWlibmhXdUFZanhmLUZUZllQUWZ2QnluN29iVlFNNTdwSy1GNEZUcTVfZjl1dzM0QXcyS3VDRlhGdTg5QTZQVlRTbHc2NEszeGE5UzgxamF3aEs0Um94akNyUU9POG1ZM2YxZ1pKM2haTkFEUFBYX1AyR1laQ2tsa1BLRDlvNkFzTTlQNmZkYUFVYnFpZ3I4enFQUWVqOWxzN0ZfNTA3dDI3ZHREQWZRVzJXRVdlNFJYMjBDdEs0U0Z1d2E2a2lFeFBDeUE3OW44ZEJmdEFXQ3doemc?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 11:50:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 66,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "b74553417e092a9d62e15219c5e86a09_0",
+    "title": "Rupee breaks four-day losing streak, hedging from importers trims gains - Reuters",
+    "text": "Rupee breaks four-day losing streak, hedging from importers trims gains Reuters Rupee rises 12 paise to close at 90.18 against U.S. dollar The Hindu Rupee rebounds! Currency rises 18 paise after 4-day losses; reaches 90.12 against US dollar Times of India The nominal growth trap: How weak corporate earnings and a depleted reserve chest are weighing on the rupee livemint.com Rupee Rises Against US Dollar: Forex News Rediff MoneyWiz",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdDVmZkdlbHdKdDlnRm5jRlJOd0Iwd05nQjJMSmFWOWNJRUFuNG5VS25LQjRxVm9HNzZkU3d3WjdLR2E4TkJwQlB3eWxzMkNONzkwMm5uRzg4RmZRdm1XeDJhNFRGY1BheWJJTnFmbVpyaFItd2xYNDNrX3JoU1hpSl9OeEt3QTlQWlhhRWQ2Q09VbTFJUjd0ZElyTE55dWNtM24ycWhRVTQ2QW5WZmc?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 10:04:43 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 69,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "c0b8169f07f3fbdbc0649cae2f4228e5_0",
+    "title": "Xiaomi launches Redmi Note 15 5G and Redmi Pad 2 Pro 5G in India - The Hindu",
+    "text": "Xiaomi launches Redmi Note 15 5G and Redmi Pad 2 Pro 5G in India The Hindu Redmi Note 15 launched in India with 108MP camera, Snapdragon 6 Gen 3, curved AMOLED display, and more 91mobiles.com Xiaomi hopes to start 2026 on the right ‘Note’ with new devices Times of India Redmi Note 15 5G launched in India at Rs 22,999: Check specs and features MSN Redmi Pad 2 Pro 5G Launched in India With 12,000mAh Battery, 12.1-Inch Display: Price, Specifications Gadgets 360",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOUJOMmU1a3c4STVteG5TWXFJaENhXzhIUEhOUnQ5Tzh6V3plVkxMUGEwdDh2WU5ldlRGYVlMY1ZCZkJ1clVRZndKZ3BiRFlodzdYY1o4eUdXVUo1Vmo1RmkxSXFucXcyekxVUUNFNDVsb1FWakxCRzBfaGVfTVVjSVhFMmxTQmJ4cjQ1MlAxZzI3d1NLSWo0YnE1OF9ocDJld09RcThPeHRnd0l5WGY1dS1VWXJaS1ZRN0FkckN0QncwYlVoX3l2dUkxNEwwS3dkc1lv0gHaAUFVX3lxTE5qdzhlaEhiRVhVTzIzYTJhb1Y2b29Wc2Z6NmV4bmFfd3U1WjhvSEJmQzJZdWVUM21JeTkxZzU5dzJhMndzVjY5d1QzcmdYNDVwdUlMOHVZYmxaRFh3V0ZPTjctTHotUWZ6V3hiN0F0MmgyR004eWc2ZU1vTE5rWTBQRWt1LUxjeUV4ajNDMlp0YVBRYmctUTMzeE1QQVBXY2tRajJCQU9qMGpUQTJzdUl1U0dtUmRWdDk0WGFfcFdtWDNWX0dCRzc1T0lNR2kxd0JURTlTeWZQdFNB?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 06:55:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 82,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "83a53af725098da47adeac9ce33e4c74_0",
+    "title": "LEGO just brought out a smart brick, unlocking new generation of play - Euronews.com",
+    "text": "LEGO just brought out a smart brick, unlocking new generation of play Euronews.com Lego unveils tech-filled 'Smart Bricks' - to play experts' dismay BBC Lego’s Smart Brick Gives the Iconic Analog Toy a New Digital Brain WIRED CES 2026: Lego's Smart Brick adds sound and light to your builds—but it's not AI Times of India Follow the Lego CES 2026 press conference live right here Engadget",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN01KMDFKLUh3Y2dwTmVJZ0ZrUWhMZF9PLVc3MERndm5zbWdicnF2OWJoRGlVSUJMWXdwWTNmOGNvM1pUN0pzeXBvS1J0S1I2bTJZQU80OE9rbFZoNUhQV2xWY2RfM1FVRkIxdHducGE1WDZhWnhjN2pFYkZXaFp0REpWZGZtdnVlM0ZOVzRVX0RwUmNydDJUNjRFOGpoU0JBRWpvUUU5dGl5T0lvbFByaXRIeEp4YzZXTTRZVTRWXzJoc2pQMDlKRw?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Mon, 05 Jan 2026 19:49:33 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 66,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "249835314ba9b17af6ac4f69b7331f83_0",
+    "title": "Engineering for Perfection: How Samsung Engineered the Galaxy Book6 Series To Redefine PC Performance Without Compromise - samsung.com",
+    "text": "Engineering for Perfection: How Samsung Engineered the Galaxy Book6 Series To Redefine PC Performance Without Compromise samsung.com Samsung’s new Galaxy Book 6 laptops get new Intel chips with MacBook vibes [Gallery] 9to5Google Samsung’s Galaxy Book6 series debuts at CES 2026 with a clear focus on performance, AI and portability The Economic Times Samsung unveils Galaxy Book6 series laptops with Intel's latest 18A processors - GSMArena.com news GSMArena.com Samsung Galaxy Book 6 touchpads get a MacBook-inspired upgrade SamMobile",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTUhxSVpPLW1GR29UQ0lzSmNVYVV0ZjhIbzVqaWNraWtVNmFUTkJLZkdlaThOOUhvNnE2dXRNSlVQckotS09zMmQ2eU0tTElGRTJGM29qYXdXeWI3dlFWQ3JlYTNrUGRWdU52ZEJfTnloa3BfbDF6UWdMbGdES0wweGlkekVUWWJwS3VtbFNTdzZxTVFOSXdMd01hWUZySmoyOFNLdUhaekt6Z1lGTXI3elNRTjV5aWZWSGFleWFLS0ppdURZNFZVeFlwOTBnRGhCYzJYSG1na2t2RlVOY2xibTdfYkxHQQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Mon, 05 Jan 2026 23:00:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 77,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "d31bc2c0d791db5fabbee106752e48d4_0",
+    "title": "Kartik Aaryan’s Mystery Girl Breaks Silence On Dating Rumours Amid Goa Vacation Speculations - News18",
+    "text": "Kartik Aaryan’s Mystery Girl Breaks Silence On Dating Rumours Amid Goa Vacation Speculations News18 'I’m not his gffff!!!': Kartik Aaryan's rumoured girlfriend FINALLY REACTS to the DATING RUMOURS Times of India Kartik Aaryan Dating UK-Based Karina Kubiliute? They Unfollow Each Other Amid Viral Photos iDiva ‘I am not Kartik Aaryan’s girlfriend’: Karina Kubiliute responds to rumours on Reddit after actor’s Goa pics go viral The Indian Express Kartik Aaryan’s Goa pic goes viral, internet points to ‘mystery girl’ India Today",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVFV4Y01xQ0E1WmVCWGJ5djBjQVVPQUR2YTJfYk80U1JqR2FJM2FUa1pWZmRhdHp6ajBvSlIxd3RZU0FNZ3FzcFpoTmN1cDRTRFB0cE12Z3VzUENBbkVBTlJoLUFFLXI0bnhuMGRKSFhCaGxHa3d2X3BGd2p5cG5CbUJQM185dXI4VnM2SnhIM0xEbGhOcThiQzNIUHlDUEtZUmlBalFvMGVwdF83QXJYVHJEeEpNcGU0VzdQamdMZlpCTDRhaFdRcEpSYy1sNTFVQ09JRC10MFM3d0c0RzV2cG1KQdIB6AFBVV95cUxQNjR0dXNYVEtneThyZTg4a284LW91WFdoYk5PeUpCWWhPQy0ySlVnSkNZdzRZZm5DLURPZFNBUDROQXh5dTJQcndiTG02dDZ2TkJVVXJlWnRNb0F3NTJXZTBpME03WWZNNUVCUkQ4WkE3NkFXeTNkNUVEejVydkNuZTFnT2JvdEFvS0hqdlA1LUhZd1pETWpmTmlUSzhYTmU5SGd3WFZ4V3FFVkdJU2JSSG56Z3A4NWI4TFVlcWFFNGRhSmRFU2lJNFdEWWRiOFQySUhnak5hY1YtLVM3SzB5MTdZRFpGNmE3?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 10:09:58 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 80,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "f12ac719459d0b90325222ce8bb485a9_0",
+    "title": "Prabhas' The Raja Saab Pre-Release Business and Break-Even Details - Sacnilk",
+    "text": "Prabhas' The Raja Saab Pre-Release Business and Break-Even Details Sacnilk 'The Raja Saab' first review: Prabhas shines in new genre; UA16+ certificate cleared Times of India Raja Saab & MSG Makers Approach Telangana HC for Hikes Gulte CBFC Clamps Down on Violence in ‘The Raja Saab’ Deccan Chronicle 'The RajaSaab' runtime reduced? Prabhas's movie edited for optimal experience: Report theweek.in",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd1o0bjV4amNyS3pZMUphcTU3U2RXUkd5Nm5fOTdOdVNsZVZqMW91aEhreDNVSXhIOEIxVlNCVFFzVnZ1REZtTml4eTg2VS1odVlZNzhrNzlfcW1ZMUFzUy1iWk5nN0pkYjBfcUhoZFRGelllV2Q4emVrWExaeWxsRGduakxyZHFjV25rUjFnNkR6aUU1bk9J?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 10:48:51 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 60,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "d5a4f1ba5d3955b5abf51bb89aef1a1c_0",
+    "title": "Deepika Padukone’s heartwarming gesture toward fan’s mother wins hearts: ‘Paying my internet bills just for this’ | Bollywood - Hindustan Times",
+    "text": "Deepika Padukone’s heartwarming gesture toward fan’s mother wins hearts: ‘Paying my internet bills just for this’ | Bollywood Hindustan Times Deepika Padukone ditches designer drama making a Rs 4,000 sweater look like quiet luxury at her pre-birthday meet Times of India Deepika Padukone announces new initiative for emerging talent in film industry The Hindu How Deepika Padukone Stays Fit At 40: A Look At Her Diet And Fitness Routine NDTV Deepika Padukone’s 40th Birthday: Actor Invites 50 Fans Via Flights, Gives Hampers, Flexes Ranveer Singh’s Dh iDiva",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNTHo2NzgtRUFrTnZLWk5hWllsLUJIMGhuT1RzRHUxSng5dDBXV2NwMFNCM3FmWWh4dzVRTlJiY09PT0ltcHdueXAyWGc2R3hOb3ZLWmNLMUZVYVhodV9zSnBwUXdjMURMRmxPeDFOUXoxTlZYSFFSM0FoRkUwX29NY0R5R0RkZnYzUVRzcGVlTFdGQ3pITk5NMEhpUnI5VnVZdkIyS19sRDZzUk54U2ctQXhEVThsZDQ2TDRzSGw4THdweENBQWo4dmVEVUxqT3lTdWQzLXpkQXBWLWpFTzU2Rm5UcVBLYmZMTGUzSzJKQ1lORk82X3BFN0hERUk4cUliY1BUeWxPOUtWdnMxTDcwdkVaZVFUVVFSTW8welRka9IBpAJBVV95cUxOMmVMX2F3WnhNcktfWXp5V1d1RTM5dXZuZF95Z0FseTF6ZnBLbFhDMUVERnBEMVJxWGxScENDVTJiZllsZFRfeEFRUlZWc2Y5OU9tclI4TW1MbVlHclJjdW5zZUcwbXFUUDZva21IUkNUUUhOT3NRMXFxdW5ydUlvZmQwU0xpSWk1MFcxNVoyT3JKTnpsZDh0VE1FcEVhR1BDSGtQVHl6NzZVT2pyMlBEYlhXWlRSaXZKQ1JlcmpuMWJFQlhWSk5Odjc4SWJrTHRyNkdHdEdudXhLYm0wb2JpSDM0cXhOeXBZQTZUUkw0SUVHYUMwVENnTl9DbkkyN0xDbjU0YzRsWHhjbV9DLXJ1anZIWmRHQmVPTEFsTzhUOFdQTlpr?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 05:23:12 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 87,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "b6e35eaf6d01d4d2bc5dff73df89edff_0",
+    "title": "ICC to meet with BCB over refusal to play T20 World Cup matches in India - ESPNcricinfo",
+    "text": "ICC to meet with BCB over refusal to play T20 World Cup matches in India ESPNcricinfo Excluded from IPL, Bangladesh pacer Mustafizur Rahman joins Pakistan Super League; PSL confirms Times of India Bangladesh Receive 'T20 World Cup Revenue' Warning Amid Ongoing Controversy NDTV Sports Mustafizur Rahman unlikely to get any compensation after KKR releases him The Hindu The Mustafizur Rahman story: Village boy, artful pacer, now an unwitting political pawn The Indian Express",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQXRYNTNoN2tkRGtrWlpQaE1xVDFUOE9oX2JhMDhNa24yMzZ6ODc0aWxSZC1ETTl1WmhvRnliaGJNQkdya0JhSTFLUnJ2dURYT0xQVWJkMFhrSm9vTjhmWVlUbFFIclhPaW8wNnFJVUdKeGI3dWM2M0lqSFFoRG1vR0FHYXNKOXFidnlfTWRkSHM1M0RQX2QtMm9FVUR1anV0MFF5RU1QVXl5QXdhRFBCcGpIT2lTUlNtZlNvcDdtSDJ3RFZLRDBN?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 14:32:48 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 73,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "ea63b464b02bdb2cdb34a6d2c910d193_0",
+    "title": "Sports Minister Mansukh Mandaviya Takes Big Call On ISL, Puts An End To Indian Football Crisis - NDTV Sports",
+    "text": "Sports Minister Mansukh Mandaviya Takes Big Call On ISL, Puts An End To Indian Football Crisis NDTV Sports New ISL season to start on February 14 ESPN India Football: ISL to start Feb 14, all clubs to participate, announces sports minister The Economic Times Indian Super League to start on February 14, all clubs to participate: Sports minister Mandaviya Telegraph India ISL 2025-26 to start on Feb 14, all clubs to participate: Sports Minister Sportstar",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS1c2VkExazJNdTNHdHkwSG42RDh6WW5RVmZJZDBORDd5NzRCWWdIWFRIbkxfdVFIc0Z3M0U1em1uUW1tb1hESktjbWE3YThiOEFaNmpELXhpdFNOTFlNal9meks0VUs3anBxX2FrNm45TTh0bG1JWVF3bGFPV2o0TjdKQllEb2Y2bFdzSHpQWmpoQTBxejZOTTgySWszb0FtNVFEa1NKdHNpMzMxT09NY0F2QlNqOFNLME9UQUtyQmJWVU91VHZqVnhmclZnaVA4?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 13:09:55 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 75,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "63cf88e4cf33235d1d16dc4e59a0f8d3_0",
+    "title": "Steve Smith overtakes Don Bradman: Now behind only Virat Kohli and Sachin Tendulkar as Aussie rewrites As - Times of India",
+    "text": "Steve Smith overtakes Don Bradman: Now behind only Virat Kohli and Sachin Tendulkar as Aussie rewrites As Times of India Stats - Steven Smith only behind Don Bradman, another big ton for Travis Head ESPNcricinfo When Head ran free and Smith went inward Cricbuzz.com Head takes pride in carrying Australia's run-scoring load ICC Steve Smith becomes second-highest run-scorer in Ashes, only behind Donald Bradman The Hindu",
+    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOSmRwU1JXVVNBWEtKU25KWkVNLVFGcWlhVFpPS0xyazNQcFZaeUFpWW54QTdNcmFXU2ctMEU3SF90YUFJZFpsWUNySzhBNlhpTUtUcXFvYU5CUXBfSHVUZk5IeU5xLU11VkR3NlJEZllsVGRDcVdLR2hWTV9HX2FPRVJiRUhON3gyemVwcDJ3NDBia2pPaDQ5RFpVcWQ1ZFoyMzZ5RlRJMmsxM2ZwODBLQnNrNHRRckhVN2Y4ZnFmZ25WVXpCeFJZSGJOLVZ5TEVGN1VhMHZIYW8zNzlOWGhROS1ZYjJsdDNTMjFaLUJ0dUYwVFR1MGVVb0EwbXl5VDBhZTcwR25VU1ctTHBaTV9mbXJHNGlqbXRLdlBEWVBKSkV5Q0RqcG9qb3E2UmZUUQ?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 07:45:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 66,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "2b8cc256e279f480fbc20eec9693db2a_0",
+    "title": "India’s Cosmic Dust Experiment success, ISRO says Ground-breaking Hunt for Interplanetary Secrets - United News of India (UNI)",
+    "text": "India’s Cosmic Dust Experiment success, ISRO says Ground-breaking Hunt for Interplanetary Secrets United News of India (UNI) India’s Cosmic Dust Experiment - Ground-breaking Hunt for Interplanetary Secrets! isro.gov.in ISRO’s maiden home-made dust detector detects interplanetary dust particles striking Earth every 1,000 sec The Economic Times Isro’s dust detector clocks constant bombardment of cosmic particles Times of India ISRO scientists bank on POEM payload for cosmic dust particle study The New Indian Express",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZGd6OXhjZkh2bnVPY0FIeE5NeFM5U01OdzdmZ1lFTWltWERWWHVGWkhVRWVQVk4yenY1X3ViM044MUpvckg1SmhvSzBkeGZMREJWWFlVU3BYd3EyeHAxTzZyQ2dpd1JJRDJ2ZEk1Z0ZjNlBPdmNiZkFtX3YwbzhzTmhQc1dYajZQZ2xWaDNQcFAxdGJfajdfdngxSGhEX0pMZnR3cnZDU21taDMxbFlVTU5jZzdqQ1hXZ0tPWjhBNHJxXzZGbDVIemNoRjRfV0tOcEIyT25BZVo4aHNJUlE?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Tue, 06 Jan 2026 07:38:00 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 72,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  },
+  {
+    "id": "9505ed2619cf5135727245e8988ba71c_0",
+    "title": "AIIMS, Harvard and Stanford-trained gastroenterologist reveals what happens when you skip sugar for 14 days | Health - Hindustan Times",
+    "text": "AIIMS, Harvard and Stanford-trained gastroenterologist reveals what happens when you skip sugar for 14 days | Health Hindustan Times What Happens When You Quit Sugar For 14 Days, AIIMS Gut Doctor Explains NDTV What happens when you skip sugar for 14 days? Harvard, Stanford, and AIIMS-trained gastroenterologist explains Times of India Heart surgeon with 25 years of experience shares why excess sugar is bad for heart; suggests 3 ways to cut down Hindustan Times Stop eating sugar for 14 days to keep your liver healthy, Harvard-trained doctor explains how Moneycontrol",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNcFN3UUJ4Q0FyTWVfTFFFU2V5MG9QOEhVb2xXcDBFeFVIQWo0a0ZNWHVTLVh1bGFqVUF3WkVvdEFJaXU3WEFnNV94b2x6WUJOOHF3S3FJMUFCaDQtMklOTEtvMk9zamZvT2ZJZzVVcVJoaTZGRE9uWDdDM3dsdF9WV3ZtRmVXYkM1YWlka0UyMDlCQkNFWnNtY0hPd0ZtNmp5R2VyMGswalhYamozTW5ObERCR25HR2Y0dkhaWWFqRmZTZmxUY2JlbHNnWC1MNlRjNUtZNXVZNG1Oa1VVckNCb1BMaFkwTEo3c1lkOXRadlYwZjRSVHAzNE1sSHpBXzl5Ym40Y1J30gGLAkFVX3lxTE5LaXFValFtUHNzNXdURXZuSG9TRGNwTkZpYnNBU25NVU8telV1dGdwSE5lNENqTHN4MnpjRUhQUWxuX1Z6VVd0eUtFM3lSalNhNTBlMVpkc09iY2U3LTlURG9LVHdpNUZMcFlkaTNvZkQ0LVJsVnVYVkV4dXZ6N2tuR2hIYkpjRXFrYWViTjBZY19lSmtxTTZsdzkybXJ4LXRuWFNybWFPaXUwT1lCM1MzRmg4bmpHaXJuXzNYa01lRFVVTnR2aXF2N1M5TThtdzV0eHlSWTR5S0dWV1cxcHBPMlRmb1hnUTh4SWVZSFhjR1pDNFhZR0hPRGl4XzNDYWg4czh1eWNCSlQ1NA?oc=5",
+    "source": "Google News India",
+    "source_type": "news",
+    "credibility_score": 0.85,
+    "published_at": "Mon, 05 Jan 2026 02:56:06 GMT",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "metadata": {
+      "word_count": 90,
+      "category": "social_rss",
+      "fetch_timestamp": "2026-01-06T22:46:30.713243"
+    }
+  }
+]
